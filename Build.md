@@ -11,10 +11,12 @@ must contain a compiled instance of eXist-db.
   # download ivy dependency manager
   ant setup
   
-  # build jar + 2x car
+  # download dependancies
+  # build jar
+  # create two xar files
   ant
 
-  # install jars into EXIST_HOME
+  # install all jars into EXIST_HOME
   ant install
 ```
 
