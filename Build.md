@@ -20,7 +20,7 @@ must contain a compiled instance of eXist-db.
 
 ```
 ant -projecthelp
-Buildfile: /....../messaging-replication/build.xml
+Buildfile: ....../messaging-replication/build.xml
 Build descriptor for the messaging-replication extension of eXist-db
 Main targets:
 
@@ -28,7 +28,7 @@ Main targets:
  clean-all  Reset to clean state
  compile    Compile java sources
  download   Download 3d party JAR files
- install    Install jar files into ${exist.dir}
+ install    Install jar files into ${exist.dir}/lib/extensions
  jar        Create JAR file
  prepare    Create empty directories
  setup      Download the Ivy dependency manager
