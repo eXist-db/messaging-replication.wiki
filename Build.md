@@ -1,12 +1,12 @@
 ### How to build
 
-
-First edit the build.properties and configure the EXIST_HOME location. The directory 
+- have ANT and GIT installed
+- edit the build.properties and configure the EXIST_HOME location. The directory 
 must contain a compiled instance of eXist-db.
 
 ```
   # clone from github
-  git clone
+  git clone git@github.com:eXist-db/messaging-replication.git
   
   # download ivy dependency manager
   ant setup
