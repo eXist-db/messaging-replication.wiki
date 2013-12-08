@@ -15,4 +15,4 @@ Both features use [Java Message Service](http://en.wikipedia.org/wiki/Java_Messa
 
 A binary distribution shall be made available. Build instructions are available [here](wiki/Build).
 
-Please report issues to the extension [issue tracker](issues)
+Please report issues to the extension [issue tracker](issues) but I prefer to accept [pull requests](pulls)!
