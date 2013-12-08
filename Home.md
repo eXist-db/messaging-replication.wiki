@@ -1,4 +1,4 @@
-As the name of the extension suggests, this extension provides two features for the [eXist-db](/eXist-db/eXist-db/exist) database/application server:
+As the name of the extension suggests, this extension provides two features for the [eXist-db](/eXist-db/exist) database/application server:
 
 * [Document replication](wiki/Document replication)
 * [Messaging](wiki/Messaging)
