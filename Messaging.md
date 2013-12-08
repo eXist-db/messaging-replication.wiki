@@ -1,1 +1,5 @@
-About the messaging functions
+# Send message
+
+# Receive message
+
+# Manage receivers
