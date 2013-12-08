@@ -85,3 +85,20 @@ The example connects with the same configuration paramaters to the same server t
     
 </trigger>
 ```
+
+# Quick test
+- setup Active server
+* download distribution from <http://activemq.apache.org/download.html>: The ZIP file for Windows, the TGZ for Unix.
+* start server (for testing purposes almost no configuration changes required)
+- setup and configure one or more 'consumers' instances
+* modify `conf.xml`
+* create collection `/db/replicated`
+* start 
+- setup one 'master' instance
+
+```xquery
+let $doc := doc('/db/mydoc.xml')
+for $i in (1000 to 3000)
+return
+    xmldb:store('/db/mycollection', concat('mydoc', $i , ".xml"), $doc)
+```
