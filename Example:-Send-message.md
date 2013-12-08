@@ -29,20 +29,17 @@ declare function local:handleMessage($content as item(), $params as item()*,
         util:log-system-out( 
             for $key in map:keys($messageProperties)
             let $value := map:get($messageProperties, $key) 
-            return util:get-sequence-type($value) || "-->" || $key 
-                    || "=" ||  $value || " ;  " ), 
+            return util:get-sequence-type($value) || "-->" || $key || "=" ||  $value || " ;  " ), 
             
         util:log-system-out( for $key in map:keys($jmsConfig)
             let $value := map:get($jmsConfig, $key) 
-            return util:get-sequence-type($value) || "-->" 
-                    || $key || "=" ||  $value || " ;  " )
+            return util:get-sequence-type($value) || "-->" || $key || "=" ||  $value || " ;  " )
     )
 };
 (: Configuration for setting-up an JMS connection :)
 let $jmsConfiguration :=
     map {
-        "java.naming.factory.initial" 
-            := "org.apache.activemq.jndi.ActiveMQInitialContextFactory",
+        "java.naming.factory.initial" := "org.apache.activemq.jndi.ActiveMQInitialContextFactory",
         "java.naming.provider.url" := "tcp://myserver.local:61616",
         "destination" := "dynamicQueues/eXistdbTest",
         "connection-factory" := "ConnectionFactory"
