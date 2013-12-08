@@ -60,6 +60,8 @@ jms:list() as xs:string*
 jms:report($id as xs:string) as node()
 ```
 
+A small [example](Example receiver report).
+
 ```xquery
 (:
   Start specified receiver (when stopped)
