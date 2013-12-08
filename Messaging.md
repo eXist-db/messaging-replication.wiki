@@ -7,6 +7,9 @@ jms:send(
     )
 ```
 
+[Example](wiki/Example\: Receive messages)
+
+
 # Receive message
 
 ```xquery
@@ -44,4 +47,3 @@ jms:stop($id as xs:string)
 ```xquery
 jms:close($id as xs:string)
 ```
-
