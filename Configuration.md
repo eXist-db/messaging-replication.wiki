@@ -1,4 +1,4 @@
-Only the four configuration parameters mentioned in the following table a required for every JMS connection (for both messaging and replication):
+Only the four configuration parameters mentioned in the following table a required for every JMS connection (for both messaging and replication). Please consult the linked documentation for more information.
 
 <table class="table table-hover table-striped table-bordered">
                 <caption>Mandatory configuration properties</caption>
