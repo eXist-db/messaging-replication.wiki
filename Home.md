@@ -1,7 +1,7 @@
 As the title of the extension suggests, this extension provides two features for the eXist-db database:
 
-* [Document replication](Document replication)
-* [Messaging](Messaging)
+* [Document replication](wiki/Document replication)
+* [Messaging](wiki/Messaging)
 
 With the 'document replication' feature it is possible to transparently synchronise documents and document updates into a network of eXist-db instances. The 'Messaging' feature allows to exchange 'messages' with a (enterprise) message bus.
 
