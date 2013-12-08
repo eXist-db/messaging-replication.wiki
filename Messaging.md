@@ -3,6 +3,11 @@
 A JMS message can be sent as easy as calling the `jms:send()` function with three parameters:
 
 ```xquery
+(:
+ $content  is the actual data that must be sent. This can be an XML fragment or a XSD type
+ $jmsMessageProperties  are additional key-value pairs which can be used as meta-data
+ $jmsConfiguration  are the [JMS configuration parameters](Configuration).
+:)
 jms:send(
         $content as item(), $jmsMessageProperties as map(*)?, $jmsConfiguration as map(*)
     )
