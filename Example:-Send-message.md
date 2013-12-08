@@ -47,6 +47,7 @@ let $jmsConfiguration :=
     
 (: Define HoF callback function, with 4 parameters :)
 let $callback := local:handleMessage#4 
+
 (: Additional (optional) data to parameterize the callback function :)
 let $additionalParameters := (1, "2" , xs:float(3.0))
     
