@@ -1,0 +1,2 @@
+- [the eXist-db clustering wikibook.](http://en.wikibooks.org/wiki/XQuery/eXist_Clustering) (outdated)
+- [Apache ActiveMQ download page](http://activemq.apache.org/download.html)
