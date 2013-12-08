@@ -5,7 +5,7 @@ The JMS broker receives the document from the producer instance and distributes 
 # Producer (Master)
 The replication extension uses eXist-db [triggers](http://exist-db.org/exist/apps/doc/triggers.xml) to detect when document has been changed. Triggers must defined in [collection.xconf](http://exist-db.org/exist/apps/doc/indexing.xml?q=collection.xconf&field=all&id=D2.2.6#D2.2.6) files on a per collection basis.
 
-The following XML example shows show to connect to an ActiveMQ server on the `myserver.local` host, the topic name is `dynamicTopics/eXistdb`:
+The following XML example shows to connect to an ActiveMQ server on the `myserver.local` host, the topic name is `dynamicTopics/eXistdb`:
 
 ```xml
 <collection xmlns="http://exist-db.org/collection-config/1.0">
@@ -40,6 +40,10 @@ The following XML example shows show to connect to an ActiveMQ server on the `my
 ```
 
 # Consumer (Slave)
+
+For receiving documents, a document receiver (JMS listener) must be started at each consumer instance. For this the configuration file `conf.xml` must be extended with the following XML fragment, the database must be restarted for this.
+
+The example connects with the same server the producer is connected (previous XML fragment).
 
 ```xml
 <!--
