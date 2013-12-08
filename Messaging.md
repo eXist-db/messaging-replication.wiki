@@ -39,6 +39,7 @@ jms:start($id as xs:string)
 
 ```xquery
 jms:stop($id as xs:string)
+```
 
 ```xquery
 jms:close($id as xs:string)
