@@ -24,3 +24,23 @@ handleMessage(
 ```
 
 # Manage receivers
+
+```xquery
+jms:list() as xs:string*
+```
+
+```xquery
+jms:report($id as xs:string) as node()
+```
+
+```xquery
+jms:start($id as xs:string)
+```
+
+```xquery
+jms:stop($id as xs:string)
+
+```xquery
+jms:close($id as xs:string)
+```
+
