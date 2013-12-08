@@ -1,3 +1,5 @@
+Only the four configuration parameters mentioned in the following table a required for every JMS connection (Messaging and replication):
+
 <table class="table table-hover table-striped table-bordered">
                 <caption>Mandatory configuration properties</caption>
                 <thead>
@@ -40,6 +42,10 @@
                 </tbody>
             </table>
 
+
+***
+
+The next parameters are optional and can be used to customise the JMS connection.
 
 <table class="table table-hover table-striped table-bordered">
                 <caption>Optional configuration properties</caption>
