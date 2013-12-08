@@ -1,1 +1,0 @@
-About the replication function
