@@ -7,7 +7,7 @@ jms:send(
     )
 ```
 
-
+[Example](Example send messages)
 
 
 # Receive message
@@ -26,7 +26,7 @@ handleMessage(
         )
 ```
 
-[Example](Example receive messages)
+
 
 # Manage receivers
 
