@@ -1,1 +1,8 @@
-test
+As the title of the extension suggests, this extension provides two features for the eXist-db database:
+
+* Document replication
+* Messaging
+
+With the 'document replication' feature it is possible to transparently synchronise documents and document updates into a network of eXist-db instances. The 'Messaging' feature allows to exchange 'messages' with a (enterprise) message bus.
+
+Both features use [Java Message Service](http://en.wikipedia.org/wiki/Java_Message_Service) (JMS) technology for the reliable transport of the data. The extension has been developed with the excellent [Apache ActiveMQ](http://activemq.apache.org) [message broker](http://en.wikipedia.org/wiki/Message_broker) but in essence each JMS broker implementation could be used.
