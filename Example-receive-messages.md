@@ -3,6 +3,7 @@
  : Example: register receiver with additional parameters 
  :)
 xquery version "3.0";
+
 import module namespace jms="http://exist-db.org/xquery/messaging"  
                         at "java:org.exist.messaging.xquery.MessagingModule";
 (: 
