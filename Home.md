@@ -1,4 +1,4 @@
-As the name of the extension suggests, this extension provides two features for the eXist-db database:
+As the name of the extension suggests, this extension provides two features for the [aaaa](eXist-db)eXist-db database:
 
 * [Document replication](wiki/Document replication)
 * [Messaging](wiki/Messaging)
