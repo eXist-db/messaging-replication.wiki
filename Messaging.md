@@ -2,8 +2,7 @@
 
 ```xquery
 jms:send(
-        $content as item(), $jmsMessageProperties as map(*)?, 
-        $jmsConfiguration as map(*)
+        $content as item(), $jmsMessageProperties as map(*)?, $jmsConfiguration as map(*)
     )
 ```
 
@@ -13,8 +12,7 @@ jms:send(
 
 ```xquery
 jms:register(
-            $callback as function(*), $additionalParameters as item()*, 
-            $jmsConfiguration as map(*)
+            $callback as function(*), $additionalParameters as item()*, $jmsConfiguration as map(*)
         )
 ```
 
