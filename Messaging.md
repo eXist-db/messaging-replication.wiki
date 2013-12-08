@@ -18,7 +18,8 @@ jms:register(
 
 ```xquery
 handleMessage(
-            $content as item(), $additionalParameters as item()*,  $messageProperties as map(*), $jmsConfiguration as map(*)
+            $content as item(), $additionalParameters as item()*,  
+            $messageProperties as map(*), $jmsConfiguration as map(*)
         )
 ```
 
