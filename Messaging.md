@@ -7,7 +7,7 @@ jms:send(
     )
 ```
 
-[Example](Example\: Receive messages)
+[Example](Example: Receive messages)
 
 
 # Receive message
