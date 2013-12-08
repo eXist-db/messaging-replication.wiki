@@ -42,24 +42,41 @@ jms:register(
 
 The complete [example](Example receive messages) shows how to register a HoF callback function.
 
-# Manage receivers
+# Managing receivers
+
+Finally a number of functions are available to manage the receivers:
 
 ```xquery
+(:
+  Retrieve list of receiver ids.
+:)
 jms:list() as xs:string*
 ```
 
 ```xquery
+(:
+  Get report for specified receiver.
+:)
 jms:report($id as xs:string) as node()
 ```
 
 ```xquery
+(:
+  Start specified receiver (when stopped)
+:)
 jms:start($id as xs:string)
 ```
 
 ```xquery
+(:
+  Stop specified receiver (when possible)
+:)
 jms:stop($id as xs:string)
 ```
 
 ```xquery
+(:
+  Stop and close specified receiver. Receiver cannot be started again.
+:)
 jms:close($id as xs:string)
 ```
