@@ -4,7 +4,7 @@ As the name of the extension suggests, this extension provides two features for 
 * [Messaging](wiki/Messaging)
 
 With the '[document replication](wiki/Document replication)' feature it is possible to automatically transparently synchronise documents and document updates into a network of eXist-db instances. 
-The '[messaging](wiki/Messaging)' feature allows to exchange '[messages](http://en.wikipedia.org/wiki/Message_passing)' with a (enterprise) [message broker](http://en.wikipedia.org/wiki/Message_broker).
+The '[messaging](wiki/Messaging)' feature allows to exchange '[messages](http://en.wikipedia.org/wiki/Message_passing)' with a (enterprise) [message broker](http://en.wikipedia.org/wiki/Message_broker). Both features share the same [configuration parameters](wiki/Configuration)
 
 ![ActiveMQ](http://activemq.apache.org/images/activemq-logo.png)
 
