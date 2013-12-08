@@ -1,6 +1,6 @@
 # Send message
 
-A JMS message can be sent by calling the `jms:send()` function with three parameters:
+A JMS message can be sent as easy as calling the `jms:send()` function with three parameters:
 
 ```xquery
 jms:send(
@@ -15,12 +15,7 @@ jms:send(
 Check the complete [example](Example send message) for inspiration.
 
 # Receive message
-
-```xquery
-jms:register(
-            $callback as function(*), $additionalParameters as item()*, $jmsConfiguration as map(*)
-        )
-```
+Receiving messages is a bit more complex to do. First a higher-order-function [(HoF)](http://atomic.exist-db.org/blogs/eXist/HoF) with 4 parameters need. to be defined:
 
 ```xquery
 handleMessage(
@@ -29,7 +24,25 @@ handleMessage(
         )
 ```
 
-[Example](Example receive messages)
+- `$content` is the actual data that will be received. This can be an XML fragment or a XSD type
+- `$additionalParameters` are extra values set when the HoG is registered 
+- `$messageProperties` are additional key-value pairs which (meta-data)
+- `$jmsConfiguration` is a report of the used JMS configuration parameters
+
+
+In the second step the HiF need to be registered. This will initialise and start a data receiver process (JMS listener). When a message is delivered the HoF function is called.
+
+```xquery
+jms:register(
+            $callback as function(*), $additionalParameters as item()*, $jmsConfiguration as map(*)
+        )
+```
+
+- `$callback` is the HoF callback function
+- `$additionalParameters` are additional values to be used by the HoF
+- `$jmsConfiguration` are the [JMS configuration parameters](Configuration).
+
+The complete [example](Example receive messages) shows how to register a HoF callback function.
 
 # Manage receivers
 
