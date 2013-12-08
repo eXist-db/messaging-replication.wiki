@@ -9,3 +9,6 @@ The '[messaging](wiki/Messaging)' feature allows to exchange '[messages](http://
 ![ActiveMQ](http://activemq.apache.org/images/activemq-logo.png)
 
 Both features use [Java Message Service](http://en.wikipedia.org/wiki/Java_Message_Service) (JMS) technology for the reliable transport of the data. The extension has been developed with the excellent [Apache ActiveMQ](http://activemq.apache.org) open source messaging server.
+
+
+**Please note that this extension requires knowledge about JMS, ActiveMQ and related technologies. Please buy a [book](http://activemq.apache.org/books.html) about these subjects or contact [eXist Solutions GmbH](http://www.existsolutions.com) for assistance and advice**
