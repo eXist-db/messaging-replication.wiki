@@ -43,7 +43,7 @@ The following XML example shows to connect to an ActiveMQ server on the `myserve
 
 For receiving documents, a document receiver (JMS listener) must be started at each consumer instance. For this the configuration file `conf.xml` must be extended with the following XML fragment, the database must be restarted for this.
 
-The example connects with the same server the producer is connected (previous XML fragment).
+The example connects with the same configuration paramaters to the same server the producer example has been connected with.
 
 ```xml
 <!--
