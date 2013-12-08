@@ -29,6 +29,7 @@ let $messageProperties :=
     }
 
 return
+   (: Send 10 messages :)
     for $i in (1 to 10)
     
     (: The actual message payload :)
