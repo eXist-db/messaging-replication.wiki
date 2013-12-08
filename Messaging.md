@@ -1,3 +1,5 @@
+please note for the functions on this page the user must be 'dba' or he must be in the 'jms' group
+
 # Send message
 
 A JMS message can be sent as easy as calling the `jms:send()` function with three parameters:
