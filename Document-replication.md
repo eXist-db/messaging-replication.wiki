@@ -1,6 +1,11 @@
-[replication](http://en.wikipedia.org/wiki/Replication_(computing\) )
+For the document [replication](http://en.wikipedia.org/wiki/Replication_(computing\)) feature two types of eXist-db instances are involved: The instance in which a document is added or modified (the producer or 'master' instance) and the instances that shall receive a copy of the document(change): the consumer or 'slave' instances.
+
+The JMS broker receives the document from the producer instance and distributes the data to one or more consumer instances. Theoretically there is no limit on the number of consumer instances, the performance of the producer instance is independent of the number of consumer instances.
 
 # Producer (Master)
+The replication extension uses eXist-db [triggers](http://exist-db.org/exist/apps/doc/triggers.xml) to detect when document has been changed. Triggers must defined in [collection.xconf](http://exist-db.org/exist/apps/doc/indexing.xml?q=collection.xconf&field=all&id=D2.2.6#D2.2.6) files on a per collection basis.
+
+The following XML example shows show to connect to an ActiveMQ server on the `myserver.local` host, the topic name is `dynamicTopics/eXistdb`:
 
 ```xml
 <collection xmlns="http://exist-db.org/collection-config/1.0">
