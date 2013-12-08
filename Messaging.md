@@ -26,7 +26,7 @@ handleMessage(
         )
 ```
 
-
+[Example](Example receive messages)
 
 # Manage receivers
 
