@@ -13,7 +13,7 @@ import module namespace jms="http://exist-db.org/xquery/messaging"
  : $params  Additional parameters set when registerering the callback function
  : $messageProperties JMS message properties, contains data of sender and 
  :                    the eXist-db database
- : $jmsConfig Detals about the JMS configuration (for debugging) 
+ : $jmsConfig Details about the JMS configuration (for debugging) 
  :)
 declare function local:handleMessage($content as item(), $params as item()*, 
                             $messageProperties as map(), $jmsConfig as map() )
