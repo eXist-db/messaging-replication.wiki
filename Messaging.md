@@ -1,10 +1,11 @@
 # Send message
 
-
-`jms:send(
+```xquery
+jms:send(
         $content as item(), $jmsMessageProperties as map(*)?, 
         $jmsConfiguration as map(*)
-    )`
+    )
+```
 
 # Receive message
 
