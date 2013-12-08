@@ -87,18 +87,23 @@ The example connects with the same configuration paramaters to the same server t
 ```
 
 # Quick test
-- setup Active server
-* download distribution from <http://activemq.apache.org/download.html>: The ZIP file for Windows, the TGZ for Unix.
-* start server (for testing purposes almost no configuration changes required)
-- setup and configure one or more 'consumers' instances
-* modify `conf.xml`
-* create collection `/db/replicated`
-* start 
-- setup one 'master' instance
-
+* Setup an ActiveMQ server
+ * download distribution from <http://activemq.apache.org/download.html>: The ZIP file for Windows, the TGZ for Unix.
+ * start server (for testing purposes almost no configuration changes required)
+* Setup and configure one or more 'consumer' eXist-db instances
+ * modify `conf.xml` as hinted
+ * create collection `/db/replicated`
+ * start servers
+* Setup one 'master' eXist-db instance
+ * start server
+ * start eXide
+  * create the collection `/db/replicated`
+  * create a `collection.xconf' file, store it in `/db/replicated`. eXide asks if the file needs to be processed. Please do.
+  * execute the following query:
 ```xquery
-let $doc := doc('/db/mydoc.xml')
+let $doc := <doc>just some data</doc>
 for $i in (1000 to 3000)
 return
-    xmldb:store('/db/mycollection', concat('mydoc', $i , ".xml"), $doc)
+    xmldb:store('/db/replicated', concat('mydoc', $i , ".xml"), $doc)
 ```
+* Verify the 'consumer' instances, each instance should contain 2000 documents in `/db/replicated`
