@@ -7,7 +7,7 @@ jms:send(
     )
 ```
 
-[Example](Example receive messages)
+
 
 
 # Receive message
@@ -25,6 +25,8 @@ handleMessage(
             $messageProperties as map(*), $jmsConfiguration as map(*)
         )
 ```
+
+[Example](Example receive messages)
 
 # Manage receivers
 
