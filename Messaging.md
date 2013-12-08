@@ -1,4 +1,4 @@
-please note for the functions on this page the user must be 'dba' or he must be in the 'jms' group
+**please note:** for the functions on this page the user must be 'dba' or he must be in the 'jms' group
 
 # Send message
 
