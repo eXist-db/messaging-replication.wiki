@@ -14,4 +14,4 @@ Both features use [Java Message Service](http://en.wikipedia.org/wiki/Java_Messa
 **Please note that this extension requires significant knowledge about JMS, ActiveMQ and related technologies. I'd recommend to buy a [book](http://activemq.apache.org/books.html) about these subjects or contact [eXist Solutions GmbH](http://www.existsolutions.com) for assistance and advice.**
 
 
-A binary distribution shall be made available. Build instructions are available [here](wiki/Build). Please report issues to the extension [issue tracker](issues) but I prefer to accept [pull requests](pulls)!
+A binary distribution is available via the [releases](releases) section. Build instructions are available [here](wiki/Build). Please report issues to the extension [issue tracker](issues) but I prefer to accept [pull requests](pulls)!
