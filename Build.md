@@ -16,18 +16,18 @@ must contain a compiled instance of eXist-db.
   ant
 ```
 
+### How to install
 The extension can be installed in three different ways (use one only!):
 
-- upload the generated XAR files into eXist-db using the 'Package Manager'
-- extract the jar files from the XAR file into `${exist.dir}/lib/user`
-- install all required jar using Ant:
+1. upload the generated XAR files into eXist-db using the 'Package Manager'
+1. extract the jar files from the XAR file into `${exist.dir}/lib/user`
+1. install all required jar using Ant (see 'how to build'):
 ```
   # install all jars into EXIST_HOME
   ant install
 ```
 
-
-Note: for the replication feature only the second route can be used.
+Note: for the replication feature only the second and third route (install jar files) can be used.
 
 ### Available build targets
 
