@@ -19,12 +19,13 @@ must contain a compiled instance of eXist-db.
 The extension can be installed in three different ways (use one only!):
 
 - upload the generated XAR files into eXist-db using the 'Package Manager'
+- extract the jar files from the XAR file into `${exist.dir}/lib/user`
 - install all required jar using Ant:
 ```
   # install all jars into EXIST_HOME
   ant install
 ```
-- extract the jar files from the XAR file into `${exist.dir}/lib/user`
+
 
 Note: for the replication feature only the second route can be used.
 
