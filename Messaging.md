@@ -52,14 +52,14 @@ Finally a number of functions are available to manage the receivers:
 (:
   Retrieve list of receiver ids.
 :)
-jms:list() as xs:string*
+jms:list() as xs:int*
 ```
 
 ```xquery
 (:
   Get report for specified receiver.
 :)
-jms:report($id as xs:string) as node()
+jms:report($id as xs:int) as node()
 ```
 
 A small [example](Example receiver report).
@@ -68,19 +68,19 @@ A small [example](Example receiver report).
 (:
   Start specified receiver (when stopped)
 :)
-jms:start($id as xs:string)
+jms:start($id as xs:int)
 ```
 
 ```xquery
 (:
   Stop specified receiver (when possible)
 :)
-jms:stop($id as xs:string)
+jms:stop($id as xs:int)
 ```
 
 ```xquery
 (:
   Stop and close specified receiver. Receiver cannot be started again.
 :)
-jms:close($id as xs:string)
+jms:close($id as xs:int)
 ```
