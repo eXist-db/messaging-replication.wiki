@@ -62,7 +62,7 @@ jms:list() as xs:int*
 jms:report($id as xs:int) as node()
 ```
 
-A small [example](Example receiver report).
+A simple [example](Example receiver report) to show information about the receivers.
 
 ```xquery
 (:
