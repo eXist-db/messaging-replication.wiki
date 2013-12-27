@@ -30,7 +30,7 @@ handleMessage(
 - `$jmsConfiguration` is a report of the used JMS configuration parameters
 
 
-In the second step the HiF need to be registered. This will initialise and start a data receiver process (JMS listener). When a message is delivered the HoF function is called.
+In the second step the HoF need to be registered. This will initialise and start a data receiver process (JMS listener). When a message is delivered the HoF function is called.
 
 ```xquery
 jms:register(
