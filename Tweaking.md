@@ -1,5 +1,3 @@
-# Tweaking
-
 ## connection pooling
 
 Enable connection pooling by setting the "exist.connection.pool" parameter:
