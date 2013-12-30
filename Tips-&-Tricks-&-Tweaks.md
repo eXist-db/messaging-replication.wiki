@@ -14,7 +14,7 @@ About the potential performance improvements: In the provided demonstration scri
 
 Under some conditions (e.g. during hibernation of a notebook) a connection to a broker can get lost. In the exist.log file this situation is logged the following way:
 
-'''
+```
 2013-12-30 20:57:40,330 [ActiveMQ Connection Executor: tcp://myserver.local/192.168.1.23:61616@60153] ERROR (JmsConnectionExceptionListener.java [onException]:49) - Connection reset 
 javax.jms.JMSException: Connection reset
 	at org.apache.activemq.util.JMSExceptionSupport.create(JMSExceptionSupport.java:54)
@@ -29,7 +29,7 @@ javax.jms.JMSException: Connection reset
 	at org.apache.activemq.transport.TransportSupport.onException(TransportSupport.java:96)
 	at org.apache.activemq.transport.tcp.TcpTransport.run(TcpTransport.java:200)
 	at java.lang.Thread.run(Thread.java:744)
-'''
+```
 
 The connection needs to be re-setup.
 
