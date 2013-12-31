@@ -2,7 +2,7 @@ For the document [replication](http://en.wikipedia.org/wiki/Replication_(computi
 
 The JMS broker receives the document from the producer instance and distributes the data to one or more consumer instances. Theoretically there is no limit on the number of consumer instances, the performance of the producer instance is independent of the number of consumer instances.
 
-> During the XML Prague 2013 pre-conference a presentation was given about the replication feature. The [slides](http://data.exist-db.org/publications/2013-Prague-Preconference/eXist-db%20Reliable%20Document%20Replication.pdf) are available and a [YouTube recording](http://www.youtube.com/watch?v=bpI_KNtpNdI).
+> During the XML Prague 2013 pre-conference a presentation was given about the replication feature. The [slides](http://data.exist-db.org/publications/2013-Prague-Preconference/eXist-db%20Reliable%20Document%20Replication.pdf) are available and there is a [YouTube recording](http://www.youtube.com/watch?v=bpI_KNtpNdI).
 
 # Producer (Master)
 The replication extension uses eXist-db [triggers](http://exist-db.org/exist/apps/doc/triggers.xml) to detect when document has been changed. Triggers must defined in [collection.xconf](http://exist-db.org/exist/apps/doc/indexing.xml?q=collection.xconf&field=all&id=D2.2.6#D2.2.6) files on a per collection basis.
