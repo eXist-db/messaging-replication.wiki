@@ -21,7 +21,7 @@ Only the four configuration parameters mentioned in the following table a requir
                     <tr>
                         <td>destination</td>
                         <td>The name of the (JMS) Queue or Topic.</td>
-                        <td>dynamicQueues/eXistdbTest</td>
+                        <td>dynamicQueues/eXistdbTest<BR/>dynamicTopics/eXistdbTest</td>
                         <td><a href="http://docs.oracle.com/javaee/6/api/javax/jms/Destination.html">Javadoc</a>
                         </td>
                     </tr>
