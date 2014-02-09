@@ -42,7 +42,7 @@ let $jmsConfiguration :=
     map {
         "java.naming.factory.initial" := "org.apache.activemq.jndi.ActiveMQInitialContextFactory",
         "java.naming.provider.url" := "tcp://myserver.local:61616",
-        "destination" := "dynamicQueues/eXistdbTest",
+        "destination" := "dynamicQueues/eXistdb-messaging-example",
         "connection-factory" := "ConnectionFactory"
     }
     
