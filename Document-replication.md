@@ -35,7 +35,7 @@ The following XML example shows to connect to an ActiveMQ server on the `myserve
                 Lookup destination (topic)
                 see javax.naming.InitialContext#lookup(String) 
             -->
-            <parameter name="destination" value="dynamicTopics/eXistdb-replication"/>
+            <parameter name="destination" value="dynamicTopics/eXistdb-replication-example"/>
         </trigger>
     </triggers>
 </collection>
@@ -77,7 +77,7 @@ The example connects with the same configuration paramaters to the same server t
         Lookup destination (topic)
         see javax.naming.InitialContext#lookup(String) 
     -->
-    <parameter name="destination" value="dynamicTopics/eXistdb-replication"/>
+    <parameter name="destination" value="dynamicTopics/eXistdb-replication-example"/>
     
     <!-- 
         Set the name used to identify this subscription
