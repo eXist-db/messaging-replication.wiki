@@ -59,7 +59,7 @@ The next parameters are optional and can be used to customise the JMS connection
                 <tbody>
                     <tr>
                         <td>connection.client-id</td>
-                        <td>Sets the client identifier for new connection. The ID must be unique for all connections and is optional.</td>
+                        <td>Sets the client identifier for new connection. The ID must be unique for all connections and is required for (durable) Topics.</td>
                         <td><a href="http://docs.oracle.com/javaee/6/api/javax/jms/Connection.html#setClientID(java.lang.String)">Javadoc</a>
                         </td>
                     </tr>
@@ -108,7 +108,7 @@ The next parameters are optional and can be used to customise the JMS connection
                     </tr-->
                     <tr>
                         <td>subscriber.name</td>
-                        <td>Name used to identify this subscription, required for Topics.</td>
+                        <td>Name used to identify this subscription, required for (durable) Topics.</td>
                         <td><a href="http://docs.oracle.com/javaee/6/api/javax/jms/Session.html#createDurableSubscriber(javax.jms.Topic,%20java.lang.String,%20java.lang.String,%20boolean)">Javadoc</a>
                         </td>
                     </tr>
