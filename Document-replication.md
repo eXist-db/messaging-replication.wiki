@@ -77,13 +77,19 @@ The example connects with the same configuration paramaters to the same server t
         Lookup destination (topic)
         see javax.naming.InitialContext#lookup(String) 
     -->
-    <parameter name="destination" value="dynamicTopics/eXistdb"/>
+    <parameter name="destination" value="dynamicTopics/eXistdb-replication"/>
     
     <!-- 
         Set the name used to identify this subscription
         see JMS javax.jms.TopicSession#createDurableSubscriber(Topic,String) 
     -->
     <parameter name="subscriber.name" value="SubscriptionId"/>
+
+    <!-- 
+        Set the client identifier for the connection
+        see JMS javax.jms.Connection#setClientID(String) 
+    -->
+    <parameter name="connection.client-id" value="ClientId"/>
     
 </trigger>
 ```
