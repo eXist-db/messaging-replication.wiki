@@ -18,4 +18,4 @@ A binary distribution is available via the [releases](releases) section. Build i
 
 > The extension has been developed and tested with recent eXist-db builds (built from develop/git). The extension can either work or not work with the latest released version (2.1 at the time of writing). The reason for a potential compatibility is a recent (incompatible) change in the Trigger-classes.
 
-Input from 'the community' are linked on the [Community] page.
+Input from 'the community' are linked on the [Community](Community) page.
