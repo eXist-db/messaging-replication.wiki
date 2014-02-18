@@ -14,7 +14,7 @@ Both features use [Java Message Service](http://en.wikipedia.org/wiki/Java_Messa
 **Please note that this extension requires significant knowledge about JMS, ActiveMQ and related technologies. I'd recommend to buy a [book](http://activemq.apache.org/books.html) about these subjects or contact [eXist Solutions GmbH](http://www.existsolutions.com) for assistance and advice.**
 
 
-A binary distribution is available via the [releases](../releases) section. Build instructions are available [here](wiki/Build). Please report issues to the extension [issue tracker](issues) but I prefer to accept [pull requests](pulls)!
+A binary distribution is available via the [releases](../releases) section. Build instructions are available [here](wiki/Build). Please report issues to the extension [issue tracker](issues) but I prefer to accept [pull requests](../pulls)!
 
 > The extension has been developed and tested with recent eXist-db builds (built from develop/git). The extension can either work or not work with the latest released version (2.1 at the time of writing). The reason for a potential compatibility is a recent (incompatible) change in the Trigger-classes.
 
