@@ -10,7 +10,7 @@ The '[messaging](wiki/Messaging)' feature allows to exchange '[messages](http://
 
 Both features use [Java Message Service](http://en.wikipedia.org/wiki/Java_Message_Service) (JMS) technology for the reliable transport of the data. The extension has been developed with the excellent [Apache ActiveMQ](http://activemq.apache.org) open source messaging server.
 
-### Download, Build & Contributions 
+### Download, Build, Bug Reporting & Patches 
 A binary distribution is available via the [releases](../releases) section. 
 
 Build instructions are available [here](wiki/Build). Please report issues with the extension specific [issue tracker](../issues) but I prefer to accept [pull requests](../pulls) !
