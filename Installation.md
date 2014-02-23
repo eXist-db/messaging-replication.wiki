@@ -13,4 +13,4 @@ The consequence is that the XAR files can *not* be used for the replication exte
 
 The work around is to 'unzip' the "Messaging and Replication - Java libraries"-XAR file and put all JAR files in the EXISTHOME/lib/user directory manually.
 
-> I do have an idea how to to tackle this issue, a solution will be in place in the future
+> I do have an idea how to to tackle this issue, a solution will be in place in the future. Issue is filed as [Issue 13](../issues/13)
