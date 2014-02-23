@@ -107,11 +107,21 @@ The example connects with the same configuration paramaters to the same server t
  * start eXide
   * create the collection `/db/replicated`
   * create a `collection.xconf' file, store it in `/db/replicated`. eXide asks if the file needs to be processed. Please do.
+* Test document creation replication
   * execute the following query:
 ```xquery
 let $doc := <doc>just some data</doc>
-for $i in (1000 to 3000)
+for $i in (1000 to 1010)
 return
     xmldb:store('/db/replicated', concat('mydoc', $i , ".xml"), $doc)
 ```
-* Verify the 'consumer' instances, each instance should contain 2000 documents in `/db/replicated`
+ * Verify the 'consumer' instances, each instance should contain 10 documents in `/db/replicated`
+
+* Test document removal replication
+ * execute the following query:
+```xquery
+for $i in (1000 to 1010)
+return
+    xmldb:remove('/db/replicated/', concat('mydoc', $i , ".xml"))
+```
+ * Verify the 'consumer' instances, each instance should contain 0 documents in `/db/replicated` 
