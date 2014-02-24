@@ -6,7 +6,12 @@ _At this moment I realise that the names are not well chosen: it should have bee
 
 Alternatively (e.g. when there is an corporate HTTP proxy involved requiring authorization - the Package Manager does not work in this case) the extension can be downloaded from the [GitHub servers](../releases). This site contains always the latest and greatest versions of the XARs. Additionally there is a change log available.
 
+
+***
+
+
 **Important notes for the replication extension**
+
 Due to the design of the package manager, the Java class loader adds the JAR files to the class path in a relative late phases during the startup of eXist-db.
 
 The consequence is that the XAR files can *not* be used for the replication extension, at least not for the 'Receiver' or listener part, which is configured in `conf.xml`
