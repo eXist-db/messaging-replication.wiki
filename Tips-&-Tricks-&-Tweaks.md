@@ -34,3 +34,7 @@ javax.jms.JMSException: Connection reset
 The connection needs to be re-setup.
 
 Fortunately ActiveMQ provides a reconnection feature to automatically reconnect to the broker. More details can be found on the [ActiveMQ documentation](http://activemq.apache.org/how-can-i-support-auto-reconnection.html).
+
+```url
+failover:tcp://host:port 
+```
