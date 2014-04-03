@@ -22,3 +22,15 @@ Caused by: java.lang.NoSuchMethodError: org.exist.collections.triggers.DocumentT
 ```
 
 Answer: The internal Trigger interface (API) has been changed during development of eXist-db 2.2. Please update the extension-code to at least commit [15fe9259a8](https://github.com/eXist-db/messaging-replication/commit/15fe9259a8dd360dfc5d8ee213e537c16482a19c)
+
+### Q: how to set logging visible for replication
+
+Update log4j.xml with the following lines 
+
+```xml
+<category name="org.exist.replication" additivity="false">
+  <priority value="debug"/>
+  <appender-ref ref="console"/>
+  <!-- <appender-ref ref="exist.core"/> -->
+</category>
+```
