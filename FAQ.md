@@ -25,7 +25,7 @@ Answer: The internal Trigger interface (API) has been changed during development
 
 ### Q: how to set logging visible for replication
 
-Update log4j.xml with the following lines 
+The producer/master mainly logs on debug level unless something bad or unexpected happens. Update log4j.xml with the following lines:
 
 ```xml
 <category name="org.exist.replication" additivity="false">
