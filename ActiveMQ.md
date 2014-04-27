@@ -1,7 +1,7 @@
 Getting started with ActiveMQ is a relatively simple process:
 
 1. Download latest version of `ActiveMQ` from the [website](http://activemq.apache.org/download.html). Be sure to download the correct archive since the content is different:
- 1. For **UNIX** based systems the `.tar.gz' file (`apache-activemq-X.Y.Z-bin.tar.gz`)
+ 1. For **UNIX** based systems the `.tar.gz` file (`apache-activemq-X.Y.Z-bin.tar.gz`)
  1. For **Windows** the `.zip` file (`apache-activemq-X.Y.Z-bin.zip`) 
 1. Extract the archive to your harddrive.
  1. The location is from now referred as `ACTIVEMQ_HOME`.
