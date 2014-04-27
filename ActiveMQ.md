@@ -13,5 +13,5 @@ Getting started with ActiveMQ is a relatively simple process:
  1. **Windows**
   1. Direct `bin\activemq.bat`
   1. Via the [service wrapper](http://wrapper.tanukisoftware.com/doc/english/launch.html) `bin\[win32|win64]\activemq.bat`
-1. Customize ActiveMQ by modifying ``ACTIVEMQ_HOME/conf/activemq.xml`
+1. Customize ActiveMQ by modifying `ACTIVEMQ_HOME/conf/activemq.xml`
  1. Read the book voor these advanced topics.
