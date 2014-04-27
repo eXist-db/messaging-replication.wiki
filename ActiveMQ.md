@@ -9,7 +9,7 @@ Getting started with ActiveMQ is a relatively simple process:
 1. Start the application
  1. **UNIX**
   1. Direct: `./bin/activemq`
-  1. Via the [service wrapper](http://wrapper.tanukisoftware.com/doc/english/launch.html) './bin/[unixname]/activemq`
+  1. Via the [service wrapper](http://wrapper.tanukisoftware.com/doc/english/launch.html) `./bin/[unixname]/activemq`
  1. **Windows**
   1. Direct `bin\activemq.bat`
   1. Via the [service wrapper](http://wrapper.tanukisoftware.com/doc/english/launch.html) `bin\[win32|win64]\activemq.bat`
