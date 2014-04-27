@@ -43,7 +43,15 @@ The following XML example shows to connect to an ActiveMQ server on the `myserve
 
 # Consumer (Slave)
 
-For receiving documents, a document receiver (JMS listener) must be started at each consumer instance. For this the configuration file `conf.xml` must be extended with the following XML fragment, the database must be restarted for this.
+For receiving documents, a document receiver (JMS listener) must be started at each consumer instance. This can be done via two routes: 
+
+1. Define a `StartupTrigger` in`conf.xml'
+2. Call an XQuery function
+
+Both are described in the following paragraphs.
+
+## conf.xml
+For this route the configuration file `conf.xml` must be extended with the following XML fragment; when finished the database must be restarted to effectuate the change.
 
 The example connects with the same configuration paramaters to the same server the producer example has been connected with.
 
@@ -93,6 +101,31 @@ The example connects with the same configuration paramaters to the same server t
     
 </trigger>
 ```
+## Xquery function
+
+Starting the replication listener can be as easy as calling the `replication:register($jmsConfiguration)` function:
+
+```xquery
+xquery version "3.0";
+import module namespace replication="http://exist-db.org/xquery/replication" 
+              at "java:org.exist.replication.xquery.ReplicationModule"; 
+let $jmsConfiguration := map {
+        "java.naming.factory.initial" 
+                := "org.apache.activemq.jndi.ActiveMQInitialContextFactory",
+        "java.naming.provider.url" := "tcp://myserver.local:61616",
+        "connection-factory" := "ConnectionFactory",
+        "destination" := "dynamicTopics/eXistdb-replication-demo",
+        "subscriber.name" := "SubscriptionId",
+        "connection.client-id" := "ClientId"
+    }
+              
+return
+    replication:register($jmsConfiguration)
+```
+
+To have the function started au database startup, please consult (####).
+
+Note that this functions is available starting `v0.7` of the extension.
 
 # Quick test
 * Setup an ActiveMQ server
