@@ -18,6 +18,8 @@ Build instructions are available [here](wiki/Build). Please report issues with t
 ### Install
 Instructions on how to install the extension can can be found on the [Installation](wiki/Installation) page. Also consult the [compatibility page](wiki/Compatibility) to verify your system/database configuration.
 
+A [quick start](ActiveMQ) for [ActiveMQ](ActiveMQ) is [available](ActiveMQ) too. 
+
 ### Notes 
 > The extension has been developed and tested with recent eXist-db builds (built from develop/git). The extension can either work or not work with the latest released version (2.1 at the time of writing). The reason for a potential compatibility is a recent (incompatible) change in the Trigger-classes.
 
