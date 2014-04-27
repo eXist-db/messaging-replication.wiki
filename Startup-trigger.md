@@ -1,4 +1,4 @@
-With the module it is possible to start xquery scripts during the startup of eXist-db. For this a ```StartupTrigger``` is used, which can be specified as (per 2014-03-29 in develop/2.2)
+With the module it is possible to start xquery scripts during the startup of eXist-db. For this a `XQueryStartupTrigger` is used, which can be specified as (per 2014-03-29 in develop/2.2) as:
 
 ```xml
  <startup>
@@ -11,7 +11,8 @@ With the module it is possible to start xquery scripts during the startup of eXi
   </startup>
 ```
 
-In older versions of eXist-db the trigger was part of the replication/messaging extension:
+## Legacy
+For older versions of eXist-db the trigger was originally part of the replication/messaging extension; this code will be remove in the future.
 
 ```xml
 <startup>
@@ -23,4 +24,5 @@ In older versions of eXist-db the trigger was part of the replication/messaging 
     </triggers>
 </startup>
 ```
-please note the latter might not work when running from a XAR file.
+
+Please note that the `org.exist.messaging.receive.XqueryStartupTrigger` will not work when the extension is executed from a XAR file. For this the JAR files of the XAR must be extracted into `lib/user`
