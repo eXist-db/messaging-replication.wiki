@@ -42,7 +42,6 @@ The following XML example shows to connect to an ActiveMQ server on the `myserve
 ```
 
 # Consumer (Slave)
-
 For receiving documents, a document receiver (JMS listener) must be started at each consumer instance. This can be done via two routes: 
 
 1. Define a `StartupTrigger` in`conf.xml'
@@ -103,12 +102,14 @@ The example connects with the same configuration paramaters to the same server t
 ```
 ## Xquery function
 
-Starting the replication listener can be as easy as calling the `replication:register($jmsConfiguration)` function:
+Starting the replication listener can be as easy as calling the `replication:register($jmsConfiguration)` function, with the same parameter set as discussed earlier:
 
 ```xquery
 xquery version "3.0";
+
 import module namespace replication="http://exist-db.org/xquery/replication" 
               at "java:org.exist.replication.xquery.ReplicationModule"; 
+
 let $jmsConfiguration := map {
         "java.naming.factory.initial" 
                 := "org.apache.activemq.jndi.ActiveMQInitialContextFactory",
@@ -125,7 +126,7 @@ return
 
 To have the function started au database startup, please consult (####).
 
-Note that this functions is available starting `v0.7` of the extension.
+> Note that this functions is available starting `v0.7` of the extension.
 
 # Quick test
 * Setup an ActiveMQ server
