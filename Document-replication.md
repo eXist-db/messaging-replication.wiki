@@ -124,7 +124,7 @@ return
     replication:register($jmsConfiguration)
 ```
 
-To have the function started au database startup, please consult (####).
+To have the function started au database startup, please consult the [XQueryStartupTrigger](Startup-trigger) documentation.
 
 > Note that this functions is available starting `v0.7` of the extension.
 
