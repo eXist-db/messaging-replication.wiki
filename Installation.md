@@ -19,6 +19,4 @@ The XQueryStartupTrigger is available after eXist-db v2.2rc. The xquery function
 
 Due to the design of the package manager, the Java class loader adds the JAR files to the class path in a relative late phases during the startup of eXist-db.
 
-
-
-For older versions of the extension (< v0.7) and eXist-db (<v2.2) the only option is to extract the JAR files from the XAR file manually into the lib/user directory.
+To enable the ```conf.xml``` startup, for older versions of the extension (< v0.7) and eXist-db (v2.1) the only option is to extract the JAR files from the XAR file manually into the lib/user directory.
