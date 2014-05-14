@@ -8,7 +8,7 @@ This has been documented in
 
 The template is already available in ```conf.xml```  (must be removed from comments)
 
-```
+```xml
 <!-- 
   XQueryStartupTrigger will execute all xquery scripts stored in the
   /db/system/autostart collection during startup of the database. 
