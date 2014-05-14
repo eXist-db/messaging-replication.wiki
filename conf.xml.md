@@ -2,7 +2,7 @@ In conf.xml two different Startup Triggers can be defined to ensure a JMS listen
 
 ### Replication: MessageReceiverStartupTrigger
 
-This has been already documented in 
+This has been already documented in [replication documentation](Document-replication#confxml)
 
 ### Messaging
 
