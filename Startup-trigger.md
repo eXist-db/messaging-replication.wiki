@@ -1,14 +1,26 @@
-With the module it is possible to start xquery scripts during the startup of eXist-db. For this a `XQueryStartupTrigger` is used, which can be specified as (per 2014-03-29 in develop/2.2) as:
+In conf.xml two different types of StartupTriggers can be defined to ensure a JMS listener is available after database startup.
+
+### Replication: MessageReceiverStartupTrigger
+
+This has been already documented in [replication documentation](Document-replication#confxml).
+
+### General: XQueryStartupTrigger
+
+Arbitrary xquery scripts can be launched automatically from the ```/db/system/autostart``` collection. Scripts can start both [messaging](Messaging#receive-message) and [replication](Document-replication#xquery-function) listeners.
+
+The template is already available in ```conf.xml```  (must be removed from comments)
 
 ```xml
- <startup>
-    <triggers>
-      <trigger class="org.exist.collections.triggers.XQueryStartupTrigger">
-        <parameter name="xquery" value="/db/script1.xq"/>
-        <parameter name="xquery" value="/db/script2.xq"/>
-      </trigger>
-    </triggers>
-  </startup>
+<!-- 
+  XQueryStartupTrigger will execute all xquery scripts stored in the
+  /db/system/autostart collection during startup of the database. 
+
+  The collection must be owned by SYSTEM/DBA mode "rwxrwx___" (0770)
+  Each of the scripts must be owned by a DBA user, group DBA, 
+  mode "rwxrwx___" (0770) with mime-type "application/xquery". 
+  The name of the scripts must end with ".xq", ".xqy" or ".xquery".
+-->
+<trigger class="org.exist.collections.triggers.XQueryStartupTrigger"/>
 ```
 
 ## Legacy
