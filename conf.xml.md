@@ -1,10 +1,10 @@
 In conf.xml two different Startup Triggers can be defined to ensure a JMS listener is available after database startup.
 
-# Replication: MessageReceiverStartupTrigger
+### Replication: MessageReceiverStartupTrigger
 
-This has been documented in 
+This has been already documented in 
 
-# Messaging
+### Messaging
 
 The template is already available in ```conf.xml```  (must be removed from comments)
 
