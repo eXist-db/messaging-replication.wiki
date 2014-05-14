@@ -1,4 +1,3 @@
-
 * Setup an ActiveMQ server
  * download distribution from <http://activemq.apache.org/download.html>: The ZIP file for Windows, the TGZ for Unix.
  * start server (for testing purposes almost no configuration changes required)
