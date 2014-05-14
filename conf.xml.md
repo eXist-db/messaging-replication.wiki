@@ -6,7 +6,7 @@ This has been already documented in [replication documentation](Document-replica
 
 ### General: XQueryStartupTrigger
 
-Arbitrary xquery scripts can be launched automatically from the ```/db/system/autostart``` collection. Scripts can start both [messaging](wiki/Messaging#receive-message) and [replication](wiki/Document-replication#xquery-function) listeners.
+Arbitrary xquery scripts can be launched automatically from the ```/db/system/autostart``` collection. Scripts can start both [messaging](Messaging#receive-message) and [replication](Document-replication#xquery-function) listeners.
 
 The template is already available in ```conf.xml```  (must be removed from comments)
 
