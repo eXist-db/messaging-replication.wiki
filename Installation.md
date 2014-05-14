@@ -15,4 +15,6 @@ Due to the design of the package manager, the Java class loader adds the JAR fil
 
 The 'listener' must be either configured in `conf.xml` as a `StartupTrigger` or can be started by calling an XQuery function (available since rev 0.7). This function can be started at database startup by using an `XQueryStartupTrigger` which can be enabled in `conf.xml` (available since eXist-db v2.2).
 
+> More information can be found on [the Startup-Triggers page](Startup-Triggers)
+
 For older versions of the extension (< v0.7) and eXist-db (<v2.2) the only option is to extract the JAR files from the XAR file manually into the lib/user directory.
