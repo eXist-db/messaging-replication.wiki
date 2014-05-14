@@ -5,8 +5,7 @@
 A JMS message can be sent as easy as calling the `jms:send()` function with three parameters:
 
 ```xquery
-jms:send( $content as item(), 
-          $jmsMessageProperties as map(*)?, 
+jms:send( $content as item(), $jmsMessageProperties as map(*)?, 
           $jmsConfiguration as map(*) )
 ```
 
@@ -36,7 +35,8 @@ In the second step the HoF need to be registered. This will initialise and start
 
 ```xquery
 jms:register(
-            $callback as function(*), $additionalParameters as item()*, $jmsConfiguration as map(*)
+            $callback as function(*), $additionalParameters as item()*, 
+            $jmsConfiguration as map(*)
         )
 ```
 
