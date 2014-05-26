@@ -1,4 +1,4 @@
-The development of the **replication extension** has been made possible by funding of 
+The development of the **replication extension** has been made possible by funds of the
 
 [U.S. Departement of State: Office of the Historian](http://history.state.gov) and the University of Richmond.
 
