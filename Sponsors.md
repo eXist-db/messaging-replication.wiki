@@ -16,4 +16,4 @@ The **messaging extension** has been sponsored by
 
 ![eXist Solutions GmbH](http://www.existsolutions.com/images/existsolutions-logo.png)
 
-A project from [eXist Solutions](eXist Solutions)
+The project has been executed by [eXist Solutions](eXist Solutions).
