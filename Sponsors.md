@@ -14,6 +14,6 @@ The **messaging extension** has been sponsored by
 
 [Rote Liste GmbH](http://www.rote-liste.de)
 
-![eXist Solutions GmbH](http://www.existsolutions.com/images/existsolutions-logo.png)
+> ![eXist Solutions GmbH](http://www.existsolutions.com/images/existsolutions-logo.png)
 
-The project has been executed by [eXist Solutions](eXist Solutions).
+> The project has been executed by [eXist Solutions](eXist Solutions).
