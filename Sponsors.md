@@ -10,9 +10,8 @@ The **messaging extension** has been sponsored by [Rote Liste GmbH](http://www.r
 
 ![Rote Liste GmbH](http://www.rote-liste.de/img/logo-rote-liste.gif)
 
-
-
 ***
 
 > ![eXist Solutions GmbH](http://www.existsolutions.com/images/existsolutions-logo.png)
+
 > The project has been executed by [eXist Solutions](http://www.existsolutions.com)
