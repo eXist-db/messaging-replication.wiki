@@ -8,4 +8,4 @@ University of Richmond
 
 ![eXist Solutions GmbH](http://www.existsolutions.com/images/existsolutions-logo.png)
 
-eXist Solutions
+A project from [eXist Solutions](eXist Solutions)
