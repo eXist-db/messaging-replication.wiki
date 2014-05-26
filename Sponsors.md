@@ -7,6 +7,13 @@ The development of the **replication extension** has been made possible by fundi
 
 University of Richmond
 
+
+The **messaging extension** has been sponsored by
+
+![Rote Liste GmbH](http://www.rote-liste.de/img/logo-rote-liste.gif)
+
+[Rote Liste GmbH](http://www.rote-liste.de)
+
 ![eXist Solutions GmbH](http://www.existsolutions.com/images/existsolutions-logo.png)
 
 A project from [eXist Solutions](eXist Solutions)
