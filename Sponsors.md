@@ -1,4 +1,4 @@
-The development of the **replication extension** has been mede possible by funding of 
+The development of the **replication extension** has been made possible by funding of 
 ![Office of the Historian](http://s3.amazonaws.com/static.history.state.gov/images/hobanner.gif)
 
 [U.S. Departement of State: Office of the Historian](http://history.state.gov)
