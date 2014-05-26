@@ -1,14 +1,10 @@
 The development of the **replication extension** has been made possible by funding of 
+
+[U.S. Departement of State: Office of the Historian](http://history.state.gov) and the University of Richmond
+
 ![Office of the Historian](http://s3.amazonaws.com/static.history.state.gov/images/hobanner.gif)
 
-[U.S. Departement of State: Office of the Historian](http://history.state.gov)
-
-and
-
 ![University of Richmond](http://upload.wikimedia.org/wikipedia/en/thumb/d/d0/UR_Shield.svg/209px-UR_Shield.svg.png)
-
-University of Richmond
-
 
 The **messaging extension** has been sponsored by
 
