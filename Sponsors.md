@@ -3,6 +3,8 @@ The development of the **replication extension** has been made possible by fundi
 
 [U.S. Departement of State: Office of the Historian](http://history.state.gov)
 
+and
+
 ![University of Richmond](http://upload.wikimedia.org/wikipedia/en/thumb/d/d0/UR_Shield.svg/209px-UR_Shield.svg.png)
 
 University of Richmond
