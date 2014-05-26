@@ -1,1 +1,1 @@
-![eXist-db](b.org/exist/apps/homepage/resources/img/existdb.gif)
+![eXist-db](http://www.exist-db.org/exist/apps/homepage/resources/img/existdb.gif)
