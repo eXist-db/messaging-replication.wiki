@@ -3,7 +3,9 @@ The development of the **replication extension** has been mede possible by fundi
 [http://history.state.gov](http://history.state.gov)
 
 ![University of Richmond](http://upload.wikimedia.org/wikipedia/en/thumb/d/d0/UR_Shield.svg/209px-UR_Shield.svg.png)
+
 University of Richmond
 
 ![eXist Solutions GmbH](http://www.existsolutions.com/images/existsolutions-logo.png)
+
 eXist Solutions
