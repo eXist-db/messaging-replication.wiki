@@ -115,7 +115,7 @@ let $jmsConfiguration := map {
                 := "org.apache.activemq.jndi.ActiveMQInitialContextFactory",
         "java.naming.provider.url" := "tcp://myserver.local:61616",
         "connection-factory" := "ConnectionFactory",
-        "destination" := "dynamicTopics/eXistdb-replication-demo",
+        "destination" := "dynamicTopics/eXistdb-replication-example",
         "subscriber.name" := "SubscriptionId",
         "connection.client-id" := "ClientId"
     }
@@ -127,4 +127,3 @@ return
 To have the function started au database startup, please consult the [XQueryStartupTrigger](Startup-trigger) documentation.
 
 > Note that this functions is available starting `v0.7` of the extension.
-
