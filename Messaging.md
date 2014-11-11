@@ -34,7 +34,7 @@ handleMessage(
 In the second step the HoF need to be registered. This will initialise and start a data receiver process (JMS listener). When a message is delivered the HoF function is called.
 
 ```xquery
-jms:register(
+messaging:register(
             $callback as function(*), $additionalParameters as item()*, 
             $jmsConfiguration as map(*)
         )
