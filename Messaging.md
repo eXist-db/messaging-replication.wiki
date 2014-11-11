@@ -5,7 +5,7 @@
 A JMS message can be sent as easy as calling the `jms:send()` function with three parameters:
 
 ```xquery
-jms:send( $content as item(), $jmsMessageProperties as map(*)?, 
+messaging:send( $content as item(), $jmsMessageProperties as map(*)?, 
           $jmsConfiguration as map(*) )
 ```
 
