@@ -24,7 +24,9 @@ The template is already available in ```conf.xml```  (must be removed from comme
 ```
 
 ## Legacy
-For older versions of eXist-db the trigger was part of the first implementations of the replication/messaging extension; this code will be removed in the future.
+For older versions of eXist-db the trigger was part of the first implementations of the replication/messaging extension; 
+
+> this feature has been removed with v0.9.0
 
 ```xml
 <startup>
