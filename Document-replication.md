@@ -12,7 +12,7 @@ The following XML example shows to connect to an ActiveMQ server on the `myserve
 ```xml
 <collection xmlns="http://exist-db.org/collection-config/1.0">
     <triggers>
-        <trigger class="org.exist.replication.jms.publish.ReplicationTrigger">
+        <trigger class="org.exist.jms.replication.publish.ReplicationTrigger">
             <!-- 
                 Class name of the initial context provider, default value 
                 for ActiveMQ
@@ -59,7 +59,7 @@ The example connects with the same configuration paramaters to the same server t
     Start JMS listener for listener of the clustering feature. 
 -->
 <trigger 
-    class="org.exist.replication.jms.subscribe.MessageReceiverStartupTrigger">
+    class="org.exist.jms.replication.subscribe.StartupTrigger">
     <!-- 
         Class name of the initial context provider, default value for ActiveMQ
         see javax.naming.Context#INITIAL_CONTEXT_FACTORY
