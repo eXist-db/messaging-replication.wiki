@@ -4,8 +4,8 @@
  :)
 xquery version "3.0";
 
-import module namespace jms="http://exist-db.org/xquery/messaging" 
-              at "java:org.exist.messaging.xquery.MessagingModule";
+import module namespace messaging="http://exist-db.org/xquery/messaging" 
+              at "java:org.exist.jms.xquery.MessagingModule";
 
 (: Configuration for setting-up an JMS connection :)
 let $jmsConfiguration :=
@@ -37,5 +37,5 @@ return
     
     return
         (: Send message to the JMS broker :)
-        jms:send( $content , $messageProperties, $jmsConfiguration ) 
+        messaging:send( $content , $messageProperties, $jmsConfiguration ) 
 ```
