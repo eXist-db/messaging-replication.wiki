@@ -58,5 +58,5 @@ import module namespace messaging="http://exist-db.org/xquery/messaging"
 **JMS receiver management:**
 ```xquery
 import module namespace jms="http://exist-db.org/xquery/jms" 
-                        at "java:org.exist.jms.xquery.JmsModule";
+              at "java:org.exist.jms.xquery.JmsModule";
 ```
