@@ -42,7 +42,7 @@ With the v0.9.0 pre-release the java-packages have been updated making them more
 **Replication:**
 ```xml
 <trigger class="org.exist.jms.replication.publish.ReplicationTrigger">
-<trigger class="org.exist.jms.replication.subscribe.StartupTrigger">
+<trigger class="org.exist.jms.replication.subscribe.ReceiverStartupTrigger">
 ```
 ```xquery
 import module namespace replication="http://exist-db.org/xquery/replication" 
