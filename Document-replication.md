@@ -59,7 +59,7 @@ The example connects with the same configuration paramaters to the same server t
     Start JMS listener for listener of the clustering feature. 
 -->
 <trigger 
-    class="org.exist.jms.replication.subscribe.StartupTrigger">
+    class="org.exist.jms.replication.subscribe.ReceiverStartupTrigger">
     <!-- 
         Class name of the initial context provider, default value for ActiveMQ
         see javax.naming.Context#INITIAL_CONTEXT_FACTORY
