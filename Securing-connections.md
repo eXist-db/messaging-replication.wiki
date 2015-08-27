@@ -6,7 +6,7 @@ Add a snippet like below to the `<broker>` section of the `activemq.xml` configu
 
 ```xml
 <plugins>
-  <simpleAuthenticationPlugin anonymousAccessAllowed="true">
+  <simpleAuthenticationPlugin anonymousAccessAllowed="false">
     <users>
         <authenticationUser username="system" password="manager"
             groups="users,admins"/>
