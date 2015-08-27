@@ -12,7 +12,8 @@ Add a snippet like below to the `<broker>` section of the `activemq.xml` configu
             groups="users,admins"/>
         <authenticationUser username="user" password="password"
             groups="users"/>
-        <authenticationUser username="myusername" password="mypassword" groups="guests"/>
+        <authenticationUser username="myusername" password="mypassword" 
+            groups="guests"/>
     </users>
   </simpleAuthenticationPlugin>
 </plugins>
