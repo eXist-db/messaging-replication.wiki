@@ -4,7 +4,7 @@
 
 Add a snippet like below to the `<broker>` section of the `activemq.xml` configuration file. Note nate ActiveMQ provides sophisticated authentication messages for 'real' usage'
 
-```
+```xml
 <plugins>
   <simpleAuthenticationPlugin anonymousAccessAllowed="true">
     <users>
