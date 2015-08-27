@@ -108,7 +108,7 @@ Starting the replication listener can be as easy as calling the `replication:reg
 xquery version "3.0";
 
 import module namespace replication="http://exist-db.org/xquery/replication" 
-              at "java:org.exist.replication.xquery.ReplicationModule"; 
+              at "java:org.exist.jms.xquery.ReplicationModule"; 
 
 let $jmsConfiguration := map {
         "java.naming.factory.initial" 
