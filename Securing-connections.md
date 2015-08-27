@@ -18,7 +18,7 @@ Add a snippet like below to the `<broker>` section of the `activemq.xml` configu
 </plugins>
 ```
 
-On the broker site define `connection.username` and `connection.password' in the scripts or in con.xml:
+On the broker site define `connection.username` and `connection.password' in the scripts or in `conf.xml`:
 
 ```xml
   <parameter name="connection.username" value="myusername"/>
