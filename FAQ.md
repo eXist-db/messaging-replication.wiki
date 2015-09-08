@@ -70,6 +70,6 @@ To prevent compression, set 'exist.document.compression' to 'none' in your messa
 ```xquery
 let $messageProperties :=
     map {
-        "exist.document.compression" := "none",  
+        "exist.document.compression" := "none"
     }
 ```
