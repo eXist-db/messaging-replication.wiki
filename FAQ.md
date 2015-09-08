@@ -60,3 +60,16 @@ import module namespace messaging="http://exist-db.org/xquery/messaging"
 import module namespace jms="http://exist-db.org/xquery/jms" 
               at "java:org.exist.jms.xquery.JmsModule";
 ```
+
+### Q: My own ActiveMQ/JMS application can not parse the messages with XML payload
+
+For efficiency reasons (XML fragments can consume a lot of memory), the XML payload is GZIPped before transport. 
+
+To prevent compression, set 'exist.document.compression' to 'none' in your message properties:
+
+```xquery
+let $messageProperties :=
+    map {
+        "exist.document.compression" := "none",  
+    }
+```
