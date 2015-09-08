@@ -65,7 +65,7 @@ import module namespace jms="http://exist-db.org/xquery/jms"
 
 For efficiency reasons (XML fragments can consume a lot of memory), the XML payload is GZIPped before transport. 
 
-To prevent compression, set 'exist.document.compression' to 'none' in your message properties:
+To prevent compression, set 'exist.document.compression' to 'none' in the message properties of the data consumer:
 
 ```xquery
 let $messageProperties :=
