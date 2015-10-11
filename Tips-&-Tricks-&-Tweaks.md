@@ -47,3 +47,20 @@ To see debug messages, update `log4j2.xml` in the `EXIST_HOME` directory:
   <AppenderRef ref="exist.core"/>
 </Logger>
 ```
+
+### authorization and authentication on connection
+
+Authentication to the broker can be added by setting the `connection.user` and `connection.password` parameters:
+
+```xquery
+let $jmsConfiguration :=
+    map {
+        "java.naming.factory.initial" 
+            := "org.apache.activemq.jndi.ActiveMQInitialContextFactory",
+        "java.naming.provider.url" := "tcp://myserver:61616",
+        "destination" := "dynamicQueues/eXistdb-messaging-demo",
+        "connection-factory" := "ConnectionFactory",
+        "connection.username" := "username",
+        "connection.password" := "password"
+    }
+```
