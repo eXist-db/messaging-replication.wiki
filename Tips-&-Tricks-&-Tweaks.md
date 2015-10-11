@@ -35,6 +35,15 @@ The connection needs to be re-setup.
 
 Fortunately ActiveMQ provides a reconnection feature to automatically reconnect to the broker. More details can be found on the ActiveMQ documentation: "[How can I support auto reconnection?](http://activemq.apache.org/how-can-i-support-auto-reconnection.html)" and "[The Failover Transport](http://activemq.apache.org/failover-transport-reference.html)".
 
-```
+```xquery
 "java.naming.provider.url" := "failover:tcp://host:61616" 
+```
+
+### debug
+To see debug messages, update `log4j.xml` in the `EXIST_HOME` directory:
+
+```xml
+<Logger name="org.exist.jms" additivity="false" level="debug">
+  <AppenderRef ref="exist.core"/>
+</Logger>
 ```
