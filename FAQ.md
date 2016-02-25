@@ -73,3 +73,10 @@ let $messageProperties :=
         "exist.document.compression" := "none"
     }
 ```
+
+### Q: The slave seems to think it's the master ... by why?
+
+The log file contains the following entry: `(ReplicationJmsListener.java) [onMessage]:111 - Incoming JMS message was
+sent by this instance.  Processing stopped.` 
+
+When the extension is started for the first time, the file `webapp/WEB-INF/data/jms.identity` is generated, containing a unique "token". With this token the extension can prevent that when a master node is also configured as a slave node, that an replication event is re-replicated. 
