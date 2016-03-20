@@ -31,7 +31,7 @@ Main targets:
  clean-all  Reset to clean state
  compile    Compile java sources
  download   Download 3d party JAR files
- install    Install jar files into ${exist.dir}/lib/extensions
+ install    Install jar files into ${exist.dir}/lib/user
  jar        Create JAR file
  prepare    Create empty directories
  setup      Download the Ivy dependency manager
