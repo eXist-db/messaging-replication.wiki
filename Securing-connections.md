@@ -36,8 +36,8 @@ let $jmsConfiguration :=
         "java.naming.provider.url" := "tcp://localhost:61616",
         "destination" := "dynamicQueues/eXistdb-messaging-demo",
         "connection-factory" := "ConnectionFactory",
-        "connection.username" := "username",
-        "connection.password" := "password"
+        "connection.username" := "myusername",
+        "connection.password" := "mypassword"
     }
 ```
 
