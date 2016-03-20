@@ -35,7 +35,7 @@ Only the four configuration parameters mentioned in the following table a requir
                     <tr>
                         <td>java.naming.provider.url</td>
                         <td>The service provider to use. The value of the property should contain a URL string.</td>
-                        <td>tcp://myserver.local:61616</td>
+                        <td>tcp://localhost:61616</td>
                         <td><a href="http://activemq.apache.org/uri-protocols.html">ActiveMQ</a>
                         </td>
                     </tr>
