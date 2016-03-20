@@ -1,6 +1,6 @@
 # Authentication
 
-### Simple example: Configuring ActiveMQ
+### Client authentication
 
 Add a snippet like below to the `<broker>` section of the `activemq.xml` configuration file. Note that ActiveMQ provides sophisticated authentication features for 'real world' usages.
 
@@ -39,6 +39,6 @@ let $jmsConfiguration :=
     }
 ```
 
-# SSL
+# Secure connection with SSL
 
-to be written
+On the [ActiveMQ](http://activemq.apache.org/how-do-i-use-ssl.html) website there is documentation how to secure connections between ActiveMQ clients and a ActiveMQ broker.
