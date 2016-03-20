@@ -2,16 +2,19 @@
 
 ### Client authentication
 
-Add a snippet like below to the `<broker>` section of the `activemq.xml` configuration file. Note that ActiveMQ provides sophisticated authentication features for 'real world' usages.
+Add a snippet like below to the `<broker>` section of the `activemq.xml` configuration file. Note that ActiveMQ provides sophisticated authentication features for 'real world' usages. The [ActiveMQ](http://activemq.apache.org/security.html) project provides documentation about pluggable security through various different providers.
 
 **Server side**
+
+Add an XML fragment to enable (simple) authentication. Please note the `anonymousAccessAllowed` attribute.
+
 ```xml
 <plugins>
   <simpleAuthenticationPlugin anonymousAccessAllowed="false">
     <users>
         <authenticationUser username="system" password="manager"  groups="users,admins"/>
-        <authenticationUser username="user" password="password"   groups="users"/>
-        <authenticationUser username="myusername" password="mypassword"   groups="guests"/>
+        <authenticationUser username="user"   password="password" groups="users"/>
+        <authenticationUser username="myusername" password="mypassword" groups="guests"/>
     </users>
   </simpleAuthenticationPlugin>
 </plugins>
