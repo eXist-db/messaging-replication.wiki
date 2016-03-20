@@ -19,11 +19,26 @@ Add a snippet like below to the `<broker>` section of the `activemq.xml` configu
 </plugins>
 ```
 
-On the broker site define `connection.username` and `connection.password' in the scripts or in `conf.xml`:
+On the client site define `connection.username` and `connection.password' in the scripts or in `conf.xml`:
 
+in XML:
 ```xml
   <parameter name="connection.username" value="myusername"/>
   <parameter name="connection.password" value="mypassword"/>
+```
+
+in XQuery
+```xquery
+let $jmsConfiguration :=
+    map {
+        "java.naming.factory.initial" 
+            := "org.apache.activemq.jndi.ActiveMQInitialContextFactory",
+        "java.naming.provider.url" := "tcp://localhost:61616",
+        "destination" := "dynamicQueues/eXistdb-messaging-demo",
+        "connection-factory" := "ConnectionFactory",
+        "connection.username" := "username",
+        "connection.password" := "password"
+    }
 ```
 
 # SSL
