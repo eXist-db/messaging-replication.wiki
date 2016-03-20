@@ -25,4 +25,4 @@ How to [get started](ActiveMQ) with [ActiveMQ](ActiveMQ) is [described here](Act
 
 **Please alse note that this extension requires significant knowledge about JMS, ActiveMQ and related technologies. I'd recommend to buy a [book](http://activemq.apache.org/books.html) about these subjects or contact [eXist Solutions GmbH](http://www.existsolutions.com) for assistance and advice.**
 
-An interesting video is available on the [Community](Community) page.
+Interesting videos are linked on the [Community](Community) page.
