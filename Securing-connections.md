@@ -2,18 +2,16 @@
 
 ### Simple example: Configuring ActiveMQ
 
-Add a snippet like below to the `<broker>` section of the `activemq.xml` configuration file. Note nate ActiveMQ provides sophisticated authentication messages for 'real' usage'
+Add a snippet like below to the `<broker>` section of the `activemq.xml` configuration file. Note that ActiveMQ provides sophisticated authentication features for 'real world' usages.
 
+**Server side**
 ```xml
 <plugins>
   <simpleAuthenticationPlugin anonymousAccessAllowed="false">
     <users>
-        <authenticationUser username="system" password="manager"
-            groups="users,admins"/>
-        <authenticationUser username="user" password="password"
-            groups="users"/>
-        <authenticationUser username="myusername" password="mypassword" 
-            groups="guests"/>
+        <authenticationUser username="system" password="manager"  groups="users,admins"/>
+        <authenticationUser username="user" password="password"   groups="users"/>
+        <authenticationUser username="myusername" password="mypassword"   groups="guests"/>
     </users>
   </simpleAuthenticationPlugin>
 </plugins>
@@ -21,13 +19,13 @@ Add a snippet like below to the `<broker>` section of the `activemq.xml` configu
 
 On the client site define `connection.username` and `connection.password' in the scripts or in `conf.xml`:
 
-in XML:
+**Client side, XML config**
 ```xml
   <parameter name="connection.username" value="myusername"/>
   <parameter name="connection.password" value="mypassword"/>
 ```
 
-in XQuery
+**Client side, in XQuery**
 ```xquery
 let $jmsConfiguration :=
     map {
