@@ -23,7 +23,7 @@ The template is already available in ```conf.xml```  (must be removed from comme
 <trigger class="org.exist.collections.triggers.XQueryStartupTrigger"/>
 ```
 
-## Legacy
+## Legacy (deprecated)
 For older versions of eXist-db the trigger was part of the first implementations of the replication/messaging extension; 
 
 > this feature has been removed with v0.9.0
