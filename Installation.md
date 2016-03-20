@@ -17,8 +17,8 @@ More information can be found on [the Startup-Triggers page](Startup-Triggers)
 
 ### Notes
 
-> It is not recommended and supported but still possible to 'just' install the extension by copying all generated and thirdpary JAR ties into `${exist.dir}/lib/user`
+> It is not recommended and supported but still possible to 'just' install the extension by copying all generated and thirdpary JAR files into `${exist.dir}/lib/user`
 
 > Due to the design of the package manager, the Java class loader adds the JAR files to the class path in a relative late phase during the startup of eXist-db. 
 
->  For older versions of the extension (< v0.7) and eXist-db (v2.1), the only option is to extract the JAR files from the XAR file manually into the lib/user directory. For these versions, the automatic extension startup should be done via ```conf.xml```. 
+>  For older versions of the extension (< v0.7) and eXist-db (v2.1), the only option to automatically start the extension, is to start the extension via an ```conf.xml``` entry. In this case all JAR files must be extracted from the XAR files and copied into the `lib/user` directory. 
