@@ -2,7 +2,7 @@ In conf.xml two different types of StartupTriggers can be defined to ensure a JM
 
 ## Replication: ReceiverStartupTrigger
 
-This has been already documented in [replication documentation](Document-replication#confxml).
+A detailed example is found in [replication documentation](Document-replication#confxml).
 
 ## General: XQueryStartupTrigger
 
