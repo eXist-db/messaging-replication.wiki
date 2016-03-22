@@ -44,4 +44,48 @@ let $jmsConfiguration :=
 
 # Secure connection with SSL
 
-On the [ActiveMQ](http://activemq.apache.org/how-do-i-use-ssl.html) website there is documentation how to secure connections between ActiveMQ clients and a ActiveMQ broker.
+
+On the [ActiveMQ](http://activemq.apache.org/) website there is documentation how to secure connections between ActiveMQ clients and a ActiveMQ broker:
+
+- [How do I use SSL](http://activemq.apache.org/how-do-i-use-ssl.html)
+- [SSL transport reference](http://activemq.apache.org/ssl-transport-reference.html) 
+
+In short
+- Create a keystore for the broker
+- Create a truststore for the client from the certificate of the broker
+- Create a keystore for the client
+- Optionally: create a truststore for the broker
+
+Add the following to the <beans>/<broker> section if not yet present to enable the SSL connector:
+
+```xml
+<beans>
+  <broker>
+    <transportConnectors>
+      <transportConnector name="ssl" uri="ssl://0.0.0.0:61618?transport.enabledProtocols=TLSv1,TLSv1.1,TLSv1.2&amp;maximumConnections=1000&amp;wireFormat.maxFrameSize=104857600"/>
+    </transportConnectors>
+  <broker>
+<beans>
+```
+
+Set `needClientAuth=true` if the client need to authenticate him/herself via his/het certificate:
+```
+<transportConnectors>
+  <transportConnector name="ssl" uri="ssl://localhost:61617?needClientAuth=true" />
+</transportConnectors>
+```
+
+Configure the paths to keystone (and truststore) (note the double <sslContext>:
+
+```
+<beans>
+  <broker>
+    <sslContext>
+      <sslContext keyStore="/path/to/broker.ks" 
+                  keyStorePassword="password"
+                  trustStore="/path/to/broker.ts"
+                  trustStorePassword="password"/>
+      </sslContext>
+  <broker>
+<beans>
+```
