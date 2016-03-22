@@ -54,6 +54,8 @@ In short:
 - Create a keystore for the client
 - Create a truststore for the broker from the certificate of the client
 
+
+## Server side
 Add the following (XML fragments) to the `<beans>`/`<broker>` section if not yet present to enable the SSL connector:
 
 ```xml
@@ -103,3 +105,19 @@ Set `needClientAuth=true` on the transport connector if the client needs to be a
   <broker>
 <beans>
 ```
+
+## Client side
+
+This need to be worked out, there are probably better options. For now edit `bin/functions.d/eXist-settings.sh` and add the following in the `set_java_options() ` section:
+
+```bash
+JAVA_OPTIONS="${JAVA_OPTIONS} -Djavax.net.ssl.keyStore=/path/to/client.ks -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStore=/path/to/client.ts";
+```
+
+For debugging the SSL the following snippet can be added:
+
+```bash
+JAVA_OPTIONS="${JAVA_OPTIONS} -Djavax.net.debug=ssl,handshake";
+```
+
+
