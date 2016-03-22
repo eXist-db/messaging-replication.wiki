@@ -68,8 +68,9 @@ Add the following to the <beans>/<broker> section if not yet present to enable t
 <beans>
 ```
 
-Set `needClientAuth=true` if the client need to authenticate him/herself via his/het certificate:
-```
+Set `needClientAuth=true` the client needs to be authenticated via the certificate. In this case the `<simpleAuthenticationPlugin>` section can be left out:
+
+```xml
 <transportConnectors>
   <transportConnector name="ssl" uri="ssl://localhost:61617?needClientAuth=true" />
 </transportConnectors>
@@ -77,7 +78,7 @@ Set `needClientAuth=true` if the client need to authenticate him/herself via his
 
 Configure the paths to keystone (and truststore) (note the double <sslContext>:
 
-```
+```xml
 <beans>
   <broker>
     <sslContext>
