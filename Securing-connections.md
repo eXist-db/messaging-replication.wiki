@@ -54,19 +54,34 @@ In short:
 - Create a keystore for the client
 - Optionally: create a truststore for the broker
 
-Add the following to the <beans>/<broker> section if not yet present to enable the SSL connector:
+Add the following (XML fragments) to the <beans>/<broker> section if not yet present to enable the SSL connector:
 
 ```xml
 <beans>
   <broker>
     <transportConnectors>
+      <!-- Enable SSL connector -->
       <transportConnector name="ssl" uri="ssl://0.0.0.0:61618?transport.enabledProtocols=TLSv1,TLSv1.1,TLSv1.2&amp;maximumConnections=1000&amp;wireFormat.maxFrameSize=104857600"/>
     </transportConnectors>
+    <sslContext>
+      <!-- Set path to keystore -->
+      <sslContext keyStore="/path/to/broker.ks" 
+                  keyStorePassword="password"/>
+      </sslContext>
+
+    <!-- Set user authentication details-->
+    <plugins>
+      <simpleAuthenticationPlugin anonymousAccessAllowed="false">
+        <users>
+          <!-- See top of page-->
+        </users>
+      </simpleAuthenticationPlugin>
+    </plugins>
   <broker>
 <beans>
 ```
 
-Set `needClientAuth=true` if the client needs to be authenticated via the client certificate. In this case the `<simpleAuthenticationPlugin>` section can be left out:
+Set `needClientAuth=true` on the transport connector if the client needs to be authenticated via the client certificate. In this case the `<simpleAuthenticationPlugin>` section can be left out and is the trust:
 
 ```xml
 <transportConnectors>
@@ -74,12 +89,15 @@ Set `needClientAuth=true` if the client needs to be authenticated via the client
 </transportConnectors>
 ```
 
-Configure the paths to keystone (and truststore) (note the double `<sslContext>`):
-
 ```xml
 <beans>
   <broker>
+    <transportConnectors>
+      <!-- Enable SSL connector with client authentication -->
+      <transportConnector name="ssl" uri="ssl://0.0.0.0:61618?needClientAuth=true&amp;transport.enabledProtocols=TLSv1,TLSv1.1,TLSv1.2&amp;maximumConnections=1000&amp;wireFormat.maxFrameSize=104857600"/>
+    </transportConnectors>
     <sslContext>
+      <!-- Set path to keystore -->
       <sslContext keyStore="/path/to/broker.ks" 
                   keyStorePassword="password"
                   trustStore="/path/to/broker.ts"
