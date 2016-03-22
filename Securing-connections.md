@@ -59,25 +59,26 @@ Add the following (XML fragments) to the `<beans>`/`<broker>` section if not yet
 ```xml
 <beans>
   <broker>
-    <transportConnectors>
 
-      <!-- Enable SSL connector -->
+    <!-- Enable SSL connector -->
+    <transportConnectors>
       <transportConnector name="ssl" uri="ssl://0.0.0.0:61618?transport.enabledProtocols=TLSv1,TLSv1.1,TLSv1.2&amp;maximumConnections=1000&amp;wireFormat.maxFrameSize=104857600"/>
     </transportConnectors>
 
-    <sslContext>
-      <!-- Set path to keystore -->
+    <!-- Set path to keystore -->
+    <sslContext>     
       <sslContext keyStore="/path/to/broker.ks" keyStorePassword="password"/>
-      </sslContext>
+    </sslContext>
 
     <!-- Set user authentication details-->
     <plugins>
       <simpleAuthenticationPlugin anonymousAccessAllowed="false">
         <users>
-          <!-- See top of page-->
+          <!-- See top of page -->
         </users>
       </simpleAuthenticationPlugin>
     </plugins>
+
   <broker>
 <beans>
 ```
@@ -88,16 +89,17 @@ Set `needClientAuth=true` on the transport connector if the client needs to be a
 <beans>
   <broker>
 
+    <!-- Enable SSL connector with client authentication -->
     <transportConnectors>
-      <!-- Enable SSL connector with client authentication -->
       <transportConnector name="ssl" uri="ssl://0.0.0.0:61618?needClientAuth=true&amp;transport.enabledProtocols=TLSv1,TLSv1.1,TLSv1.2&amp;maximumConnections=1000&amp;wireFormat.maxFrameSize=104857600"/>
     </transportConnectors>
 
+    <!-- Set paths to keystore and truststore -->
     <sslContext>
-      <!-- Set path to keystore -->
       <sslContext keyStore="/path/to/broker.ks"    keyStorePassword="password"
                   trustStore="/path/to/broker.ts"  trustStorePassword="password"/>
-      </sslContext>
+    </sslContext>
+
   <broker>
 <beans>
 ```
