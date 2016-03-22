@@ -54,7 +54,7 @@ In short:
 - Create a keystore for the client
 - Optionally: create a truststore for the broker
 
-Add the following (XML fragments) to the <beans>/<broker> section if not yet present to enable the SSL connector:
+Add the following (XML fragments) to the `<beans>`/`<broker>` section if not yet present to enable the SSL connector:
 
 ```xml
 <beans>
