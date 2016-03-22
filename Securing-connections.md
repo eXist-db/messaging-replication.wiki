@@ -114,7 +114,7 @@ This need to be worked out, there are probably better options. For now edit `bin
 JAVA_OPTIONS="${JAVA_OPTIONS} -Djavax.net.ssl.keyStore=/path/to/client.ks -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStore=/path/to/client.ts";
 ```
 
-For debugging the SSL the following snippet can be added:
+For debugging the SSL layer the following snippet can be added:
 
 ```bash
 JAVA_OPTIONS="${JAVA_OPTIONS} -Djavax.net.debug=ssl,handshake";
