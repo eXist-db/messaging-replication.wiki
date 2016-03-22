@@ -120,4 +120,34 @@ For debugging the SSL layer the following snippet can be added:
 JAVA_OPTIONS="${JAVA_OPTIONS} -Djavax.net.debug=ssl,handshake";
 ```
 
+# Jetty
 
+Don't forget to harden the web console! For this
+
+1. Enable the SSL connector
+2. Update the admin password
+
+
+## Enable the SSL connector
+
+Edit `conf/jetty.xml`, uncomment the following section. Please note the broker keystore is used for the SSL certificate with the default password:
+
+```xml
+<!--
+    Enable this connector if you wish to use https with web console
+-->
+<bean id="SecureConnector" class="org.eclipse.jetty.server.ServerConnector">
+    <constructor-arg ref="Server"/>
+    <constructor-arg>
+        <bean id="handlers" class="org.eclipse.jetty.util.ssl.SslContextFactory">
+            <property name="keyStorePath" value="${activemq.conf}/broker.ks"/>
+            <property name="keyStorePassword" value="password"/>
+        </bean>
+    </constructor-arg>
+    <property name="port" value="8162"/>
+</bean>
+```
+
+## Update the admin password
+
+Edit the file `conf/jetty-realm.properties` and change the password!
