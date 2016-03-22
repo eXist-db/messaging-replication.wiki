@@ -74,7 +74,7 @@ Set `needClientAuth=true` if the client needs to be authenticated via the client
 </transportConnectors>
 ```
 
-Configure the paths to keystone (and truststore) (note the double <sslContext>):
+Configure the paths to keystone (and truststore) (note the double `<sslContext>`):
 
 ```xml
 <beans>
