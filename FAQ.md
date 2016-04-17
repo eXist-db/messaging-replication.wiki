@@ -1,3 +1,15 @@
+### Q: What is the Concurrency Model?
+
+Single master, multi-slave.
+
+All writes must be performed on the master, reads may be performed on the master, however you will achieve better scalability by performing all reads against slaves.
+
+Replication concurrency is per-Collection hierarchy. There will be a single topic queue for each configured Collection.
+
+If a slave has a collection, with a document which is under heavy-read contention, and there is a pending update for that document on the head of the topic-queue, it may be difficult to apply that update until all reads on the document have ceased, during this period replication of updates to other documents in that Collection will be blocked... Put another way: Attempting to update a specific document (via replication) which is locked for reading (on a slave), stops all replication for that collection (on the affected slave).
+
+In future, we could possibly look at providing replication on a per-Document basis as opposed to per-Collection. Effectively, each Collection would have a fixed topic which describes adding and removing document topics, and then a number of dynamic topics for each document as they are required for updated.
+
 ### Q: I have a compile error
 
 ```
