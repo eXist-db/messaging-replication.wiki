@@ -7,7 +7,7 @@ Alternatively (e.g. when there is an corporate HTTP proxy involved requiring aut
 On the GitHub page there is a change log available.
 
 ### Enabling automatic startup of extension
-The 'receivers' of the messaging and replication features can be started by using the xquery functions. To get these 'jms listeners' started at database start, xquery scripts can be added to ```/db/system/startup```. 
+The 'receivers' of the messaging and replication features can be started by using the xquery functions. To get these 'jms listeners' started at database start, xquery scripts can be added to ```/db/system/autostart```. 
 
 More information can be found on [the Startup-Triggers page](Startup-Triggers)
 
