@@ -4,7 +4,7 @@ Enable connection pooling by setting the "exist.connection.pool" parameter:
 
 `"exist.connection.pool" := "yes"`
 
-This will enable the reuse of JMS objects which are for the JVM rather expensive to create. Allowed values: 'yes', 'true', 'no', 'false','activemq' and a full classname, e.g. 'org.apache.activemq.pool.PooledConnectionFactory'
+This will enable the reuse of JMS objects which are for the JVM rather expensive to create. Allowed values: `yes`, `true`, `no`, `false`,`activemq` and a full classname like `org.apache.activemq.pool.PooledConnectionFactory`
 
 About the potential performance improvements: In the provided demonstration scripts I increased the nr of repetitional sends to 10000. Without buffering it takes 130 seconds (77 messages/sec), with connection buffering it only takes 22.6 seconds (443 messages/sec).  That is an improvement of a factor of (almost) 6!
 
@@ -51,4 +51,4 @@ To see debug messages, update `log4j2.xml` in the `EXIST_HOME` directory:
 ```
 
 ### move collection
-If collection `a` must be moved  from `/db/b/a` to `/db/c/a` and then back to `/db/b/a`, for both collections `/db/b`and `/db/c` a replication trigger must defined in the corresponding 'collection.xconf' documents.
+If collection `a` must be moved  from `/db/b/a` to `/db/c/a` and then back to `/db/b/a`, for both collections `/db/b`and `/db/c` a replication trigger must defined in the corresponding `collection.xconf` documents.
