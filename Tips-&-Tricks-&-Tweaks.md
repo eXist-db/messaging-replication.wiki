@@ -51,4 +51,4 @@ To see debug messages, update `log4j2.xml` in the `EXIST_HOME` directory:
 ```
 
 ### move collection
-If collection `a` must be moved  from `/db/b` to `/db/c` and then back to `/db/b`, for both collections `/db/b`and `/db/c` a replication trigger must defined in the corresponding 'collection.xconf' documents.
+If collection `a` must be moved  from `/db/b/a` to `/db/c/a` and then back to `/db/b/a`, for both collections `/db/b`and `/db/c` a replication trigger must defined in the corresponding 'collection.xconf' documents.
