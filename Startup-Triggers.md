@@ -1,10 +1,7 @@
 In conf.xml two different types of StartupTriggers can be defined to ensure a JMS listener is available after database startup.
 
-## Replication: ReceiverStartupTrigger
 
-A detailed example is found in [replication documentation](Document-replication#confxml).
-
-## General: XQueryStartupTrigger
+## Automatic startup: XQueryStartupTrigger
 
 Arbitrary xquery scripts can be launched automatically from the ```/db/system/autostart``` collection. Scripts can start both [messaging](Messaging#receive-message) and [replication](Document-replication#xquery-function) listeners.
 
