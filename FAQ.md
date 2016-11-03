@@ -37,15 +37,9 @@ Answer: The internal Trigger interface (API) has been changed during development
 
 ### Q: how to set logging visible for replication
 
-The producer/master mainly logs on debug level unless something bad or unexpected happens. Update log4j.xml with the following lines:
+The producer/master mainly logs on debug level unless something bad or unexpected happens. Update log4j.xml with the following lines ad documented in the [FAQ](https://github.com/eXist-db/messaging-replication/wiki/Tips-&-Tricks-&-Tweaks#debug).
 
-```xml
-<category name="org.exist.replication" additivity="false">
-  <priority value="debug"/>
-  <appender-ref ref="console"/>
-  <!-- <appender-ref ref="exist.core"/> -->
-</category>
-```
+> note that for eXist-db v2.x the log4j xml system is a bit different, and the package name pattern is `org.exist.replication`.
 
 ### Q: My queries stopped working with v0.9.0
 
