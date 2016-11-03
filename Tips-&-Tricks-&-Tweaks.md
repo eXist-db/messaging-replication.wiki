@@ -42,7 +42,7 @@ Fortunately ActiveMQ provides a reconnection feature to automatically reconnect 
 ```
 
 ### debug
-To see debug messages, update `log4j2.xml` in the `EXIST_HOME` directory:
+To see detailed debug messages, update `log4j2.xml` in the `EXIST_HOME` directory:
 
 ```xml
 <Logger name="org.exist.jms" additivity="false" level="debug">
