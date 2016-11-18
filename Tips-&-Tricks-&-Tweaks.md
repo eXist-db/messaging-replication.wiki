@@ -41,7 +41,10 @@ Fortunately ActiveMQ provides a reconnection feature to automatically reconnect 
 "java.naming.provider.url" := "failover:tcp://host:61616" 
 ```
 
-### debug
+### Set the loglevel to debug
+
+The producer/master mainly logs on debug level unless something bad or unexpected happens. 
+
 To see detailed debug messages, update `log4j2.xml` in the `EXIST_HOME` directory:
 
 ```xml
@@ -49,6 +52,10 @@ To see detailed debug messages, update `log4j2.xml` in the `EXIST_HOME` director
   <AppenderRef ref="exist.core"/>
 </Logger>
 ```
+
+> Note that for eXist-db v2.x the log4j xml syntax is a bit different.
+
+> Note that for very old XAR versions the package name pattern is different: `org.exist.replication`.
 
 ### move collection
 If collection `a` must be moved  from `/db/b/a` to `/db/c/a` and then back to `/db/b/a`, for both collections `/db/b`and `/db/c` a replication trigger must defined in the corresponding `collection.xconf` documents.
