@@ -39,8 +39,6 @@ Answer: The internal Trigger interface (API) has been changed during development
 
 See the [FAQ](https://github.com/eXist-db/messaging-replication/wiki/Tips-&-Tricks-&-Tweaks#debug).
 
-> note that for eXist-db v2.x the log4j xml system is a bit different, and the package name pattern is `org.exist.replication`.
-
 ### Q: My queries stopped working with v0.9.0
 
 With the v0.9.0 pre-release the java-packages have been updated making them more logical and consistent. It makes the code better maintainable. Apologies for any inconvenience.
