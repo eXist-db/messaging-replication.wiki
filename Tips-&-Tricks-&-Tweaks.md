@@ -1,4 +1,4 @@
-### connection pooling
+### Connection pooling
 
 Enable connection pooling by setting the "exist.connection.pool" parameter:
 
@@ -12,7 +12,7 @@ About the potential performance improvements: In the provided demonstration scri
 
 > As of version 0.9.11 this is switched on by default.
 
-### auto reconnect
+### Auto reconnect (failover)
 
 Under some conditions (e.g. during hibernation of a notebook) a connection to a broker can get lost. In the exist.log file this situation is logged the following way:
 
@@ -57,5 +57,5 @@ To see detailed debug messages, update `log4j2.xml` in the `EXIST_HOME` director
 
 > Note that for very old XAR versions the package name pattern is different: `org.exist.replication`.
 
-### move collection
+### Move collections to/from collections
 If collection `a` must be moved  from `/db/b/a` to `/db/c/a` and then back to `/db/b/a`, for both collections `/db/b`and `/db/c` a replication trigger must defined in the corresponding `collection.xconf` documents.
