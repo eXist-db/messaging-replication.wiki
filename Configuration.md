@@ -95,7 +95,7 @@ The next parameters are optional and can be used to customise the JMS connection
                     </tr>
                     <tr>
                         <td>subscriber.durable</td>
-                        <td>Set to 'true' to create durable subscriber to a Topic. Default is 'true', set to 'false' to create a normal consumer to a topic.</td>
+                        <td>Set to 'true' to create durable subscriber to a Topic. Default is 'true', set to 'false' to create a normal consumer to a topic. Value 'true' is used by default for replication.</td>
                         <td><a href="http://docs.oracle.com/javaee/6/api/javax/jms/Session.html#createDurableSubscriber(javax.jms.Topic,%20java.lang.String,%20java.lang.String,%20boolean)">Javadoc</a>
                         </td>
                     </tr>
