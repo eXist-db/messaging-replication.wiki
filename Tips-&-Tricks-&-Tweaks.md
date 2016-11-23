@@ -59,3 +59,20 @@ To see detailed debug messages, update `log4j2.xml` in the `EXIST_HOME` director
 
 ### Move collections to/from collections
 If collection `a` must be moved  from `/db/b/a` to `/db/c/a` and then back to `/db/b/a`, for both collections `/db/b`and `/db/c` a replication trigger must defined in the corresponding `collection.xconf` documents.
+
+### Deep clean and removal of XARs
+
+for a complete cleanup and install…...
+
+- start eXist-db, uninstall both XARs via the package manager, when present
+- shutdown eXist-db
+- in `webapp/WEB-INF/data/expathrepo`  remove all remaining ‘jms’ directories
+- in `webapp/WEB-INF/data/expathrepo/.expath-pkg` edit two files
+	- `packages.txt` — remove the line containing the remaining jms lines
+	- `packages.xml` — remove the elements of the remaining jms modules
+
+
+### Install eXist-db v2.2
+- extract the contents of `messaging-replication-0.22.1-libs.zip` into `EXIST_HOME/usr/lib`
+- start eXist-db
+- upload the XAR file `messaging-replication-0.22.1-ui.xar` using the package manager
