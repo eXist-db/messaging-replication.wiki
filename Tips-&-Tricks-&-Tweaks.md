@@ -73,6 +73,6 @@ for a complete cleanup and install…...
 
 
 ### Install eXist-db v2.2
-- extract the contents of `messaging-replication-X.YY.Z-libs.zip` into `EXIST_HOME/usr/lib`
+- extract the contents of `messaging-replication-X.YY.Z-libs.zip` into `EXIST_HOME/lib/user`
 - start eXist-db
 - upload the XAR file `messaging-replication-X.YY.Z-ui.xar` using the package manager
