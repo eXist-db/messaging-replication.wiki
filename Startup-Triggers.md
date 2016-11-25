@@ -19,21 +19,3 @@ The template is already available in ```conf.xml```  (must be removed from comme
 -->
 <trigger class="org.exist.collections.triggers.XQueryStartupTrigger"/>
 ```
-
-## Legacy (deprecated)
-For older versions of eXist-db the trigger was part of the first implementations of the replication/messaging extension; 
-
-> this feature has been removed with v0.9.0
-
-```xml
-<startup>
-    <triggers>     
-        <trigger class="org.exist.messaging.receive.XqueryStartupTrigger">
-            <parameter name="xquery" value="/db/script1.xq"/>
-            <parameter name="xquery" value="/db/script2.xq"/>
-        </trigger>      
-    </triggers>
-</startup>
-```
-
-Please note that the `org.exist.messaging.receive.XqueryStartupTrigger` will not work when the extension is executed from a XAR file. For this the JAR files of the XAR must be extracted into `lib/user`
