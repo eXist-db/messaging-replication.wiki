@@ -12,14 +12,15 @@ The 'receivers' of the messaging and replication features can be started by usin
 
 More information can be found on [the Startup-Triggers page](Startup-Triggers)
 
-> The XQueryStartupTrigger is available after eXist-db v2.2rc. The xquery functions are available since rev 0.7 of the extension.
-
 
 ## eXist 2.2
 
+### Download
 Due to limitations, it is not possible to download and install one XAR; Instead a XAR file and a ZIP file miss be downloaded from [GitHub servers](../releases).
 
-Then:
-- extract the contents of `messaging-replication-0.22.1-libs.zip` into `EXIST_HOME/lib/user`
-- start eXist-db
-- upload the XAR file `messaging-replication-0.22.1-ui.xar` using the package manager.
+### Install
+- Extract the contents of `messaging-replication-0.22.1-libs.zip` into `EXIST_HOME/lib/user`
+- Start eXist-db
+- Upload the XAR file `messaging-replication-0.22.1-ui.xar` using the package manager.
+
+More information can be found on [the Startup-Triggers page](Startup-Triggers)
