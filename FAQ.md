@@ -85,9 +85,9 @@ The log file contains the following entry:
 (ReplicationJmsListener.java) [onMessage]:111 - Incoming JMS message was sent by this instance.  Processing stopped.
 ``` 
 
-When the extension is started for the first time, the file `webapp/WEB-INF/data/jms.identity` is generated, containing a unique "token". With this token the extension can prevent that when a master node is also configured as a slave node, that an replication event is re-replicated. 
+When the extension is started for the first time, the file `webapp/WEB-INF/data/jms.identity` is generated, containing a unique "token". With this token the extension can prevent in the scenario where an existdb instance is configured both as a master node and slave node, that an an replication event originated from this master server is re-replicated because of the slave-configuration. 
 
-> note: as a consequence not all files in the directory `web apps/WEB-INF/data` can be transferred between eXist-db instances. When setting up a new server, please remove this file.
+> note: as a consequence not all files  in the directory `web apps/WEB-INF/data` can be transferred between eXist-db instances. When setting up a new server, please remove this file.
 
 ### Durable messaging
 
