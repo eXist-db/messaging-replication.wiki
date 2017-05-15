@@ -4,13 +4,13 @@ Single master, multi-slave.
 
 All writes must be performed on the master, reads may be performed on the master, however you will achieve better scalability by performing all reads against slaves.
 
-Replication concurrency is per-Collection hierarchy. There will be a single topic queue for each configured Collection.
+Replication concurrency is per-Collection hierarchy. There will be a single Topic for each configured Collection.
 
 If a slave has a collection, with a document which is under heavy-read contention, and there is a pending update for that document on the head of the topic-queue, it may be difficult to apply that update until all reads on the document have ceased, during this period replication of updates to other documents in that Collection will be blocked... Put another way: Attempting to update a specific document (via replication) which is locked for reading (on a slave), stops all replication for that collection (on the affected slave).
 
 In future, we could possibly look at providing replication on a per-Document basis as opposed to per-Collection. Effectively, each Collection would have a fixed topic which describes adding and removing document topics, and then a number of dynamic topics for each document as they are required for updated.
 
-### Q: I have a compile error
+### Q: I have a AbstractTriggerProxy exception (runtime)
 
 ```
 org.exist.EXistException: org.exist.collections.triggers.DocumentTriggerProxies.add(Lorg/exist/collections/triggers/AbstractTriggerProxy;)V
@@ -39,31 +39,6 @@ Answer: The internal Trigger interface (API) has been changed during development
 
 See the [FAQ](https://github.com/eXist-db/messaging-replication/wiki/Tips-&-Tricks-&-Tweaks#debug).
 
-### Q: My queries stopped working with v0.9.0
-
-With the v0.9.0 pre-release the java-packages have been updated making them more logical and consistent. It makes the code better maintainable. Apologies for any inconvenience.
-
-**Replication:**
-```xml
-<trigger class="org.exist.jms.replication.publish.ReplicationTrigger">
-<trigger class="org.exist.jms.replication.subscribe.ReceiverStartupTrigger">
-```
-```xquery
-import module namespace replication="http://exist-db.org/xquery/replication" 
-              at "java:org.exist.jms.xquery.ReplicationModule"; 
-```
-
-**Messaging:**
-```xquery
-import module namespace messaging="http://exist-db.org/xquery/messaging" 
-              at "java:org.exist.jms.xquery.MessagingModule";
-```
-
-**JMS receiver management:**
-```xquery
-import module namespace jms="http://exist-db.org/xquery/jms" 
-              at "java:org.exist.jms.xquery.JmsModule";
-```
 
 ### Q: My own ActiveMQ/JMS application can not parse the messages with XML payload
 
@@ -94,3 +69,29 @@ When the extension is started for the first time, the file `webapp/WEB-INF/data/
 ### Durable messaging
 
 The replication feature uses a durable subscription, this cannot be changed. The messaging feature can subscribe for both Queues and Topics. For Topics , the durable subscription is optional. It can be switched on by setting the property `"subscriber.durable"          := true()`
+
+### Q: My queries stopped working with v0.9.0
+
+With the v0.9.0 pre-release the java-packages have been updated making them more logical and consistent. It makes the code better maintainable. Apologies for any inconvenience.
+
+**Replication:**
+```xml
+<trigger class="org.exist.jms.replication.publish.ReplicationTrigger">
+<trigger class="org.exist.jms.replication.subscribe.ReceiverStartupTrigger">
+```
+```xquery
+import module namespace replication="http://exist-db.org/xquery/replication" 
+              at "java:org.exist.jms.xquery.ReplicationModule"; 
+```
+
+**Messaging:**
+```xquery
+import module namespace messaging="http://exist-db.org/xquery/messaging" 
+              at "java:org.exist.jms.xquery.MessagingModule";
+```
+
+**JMS receiver management:**
+```xquery
+import module namespace jms="http://exist-db.org/xquery/jms" 
+              at "java:org.exist.jms.xquery.JmsModule";
+```
