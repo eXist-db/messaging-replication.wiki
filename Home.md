@@ -1,6 +1,6 @@
 As the name of the extension suggests, this module provides two features for the [eXist-db](/eXist-db/exist) database/application server:
 
-* [Document replication](wiki/Document replication)
+* [Document replication](wiki/Document-replication)
 * [Messaging](wiki/Messaging)
 
 With the '[document replication](wiki/Document replication)' feature it is possible to automatically and transparently synchronise documents and document updates into a network of eXist-db instances. 
