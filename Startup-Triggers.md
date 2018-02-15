@@ -5,7 +5,7 @@ In conf.xml two different types of StartupTriggers can be defined to ensure a JM
 
 Arbitrary xquery scripts can be launched automatically from the ```/db/system/autostart``` collection. Scripts can start both [messaging](Messaging#receive-message) and [replication](Document-replication#xquery-function) listeners.
 
-The template is already available in ```conf.xml```  (must be removed from comments). The Trigger will create the collection ```/db/system/autostart``` with the correct permissions during the first startup. Note that for security reasons the rules regarding the permissions are quite 'strict'.
+The template is already available in ```conf.xml```  (must be removed from comments). The `XQueryStartupTrigger` will create the collection ```/db/system/autostart``` with the correct permissions during the first startup. Note that for security reasons the rules regarding the permissions are quite 'strict'.
 
 ```xml
 <!-- 
