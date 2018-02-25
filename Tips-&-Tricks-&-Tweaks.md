@@ -62,7 +62,7 @@ If collection `a` must be moved  from `/db/b/a` to `/db/c/a` and then back to `/
 
 ### Deep clean and removal of XARs
 
-for a complete cleanup and install…...
+Sometimes a XAR file cannot be correctly deinstalled from eXist-db, e.g. because java classes are in use. As a work around the following instructions provide a rather complete cleanup and for a new install.
 
 - start eXist-db, uninstall both XARs via the package manager, when present
 - shutdown eXist-db
@@ -71,8 +71,3 @@ for a complete cleanup and install…...
 	- `packages.txt` — remove the line containing the remaining jms lines
 	- `packages.xml` — remove the elements of the remaining jms modules
 
-
-### Install eXist-db v2.2
-- extract the contents of `messaging-replication-X.YY.Z-libs.zip` into `EXIST_HOME/lib/user`
-- start eXist-db
-- upload the XAR file `messaging-replication-X.YY.Z-ui.xar` using the package manager
