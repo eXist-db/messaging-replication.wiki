@@ -7,7 +7,7 @@ With the [document replication](Document-replication) feature it is possible to 
 
 The [messaging](Messaging) feature allows the exchange of [messages](http://en.wikipedia.org/wiki/Message_passing) with an enterprise [message broker](http://en.wikipedia.org/wiki/Message_broker). Both features share the set of (JMS) [configuration parameters](Configuration).
 
-![ActiveMQ](http://activemq.apache.org/images/activemq-logo.png)
+![ActiveMQ](https://activemq.apache.org/assets/img/activemq_logo_black_small.png)
 
 Both features use [Java Message Service](http://en.wikipedia.org/wiki/Java_Message_Service) (JMS) technology for the reliable transport of the data. The extension has been developed with the excellent [Apache ActiveMQ](http://activemq.apache.org) open source messaging server.
 
