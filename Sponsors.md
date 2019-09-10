@@ -4,7 +4,7 @@ The development of the **replication extension** has been made possible by funds
 
 The **messaging extension** has been sponsored by [Rote Liste GmbH](http://www.rote-liste.de).
 
-![Office of the Historian](http://s3.amazonaws.com/static.history.state.gov/images/hobanner.gif)
+![Office of the Historian](https://history.state.gov/resources/images/Office-of-the-Historian-logo_500x168.jpg)
 
 ![University of Richmond](http://upload.wikimedia.org/wikipedia/en/thumb/d/d0/UR_Shield.svg/209px-UR_Shield.svg.png)
 
