@@ -8,7 +8,7 @@ The **messaging extension** has been sponsored by [Rote Liste GmbH](http://www.r
 
 ![University of Richmond](http://upload.wikimedia.org/wikipedia/en/thumb/d/d0/UR_Shield.svg/209px-UR_Shield.svg.png)
 
-![Rote Liste GmbH](http://www.rote-liste.de/img/logo-rote-liste.gif)
+![Rote Liste GmbH](https://www.rote-liste.de/static/logo/logo.png)
 
 ***
 
