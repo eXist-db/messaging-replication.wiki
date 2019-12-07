@@ -1,4 +1,4 @@
-For the document [replication](http://en.wikipedia.org/wiki/Replication_(computing\)) feature two types of eXist-db instances are involved: The instance in which a document is added or modified (the producer or 'master' instance) and the instances that shall receive a copy of the document(change): the consumer or 'slave' instances.
+For the document [replication](http://en.wikipedia.org/wiki/Replication_\(computing\)) feature two types of eXist-db instances are involved: The instance in which a document is added or modified (the producer or 'master' instance) and the instances that shall receive a copy of the document(change): the consumer or 'slave' instances.
 
 The JMS broker receives the document from the producer instance and distributes the data to one or more consumer instances. Theoretically there is no limit on the number of consumer instances, the performance of the producer instance is independent of the number of consumer instances.
 
@@ -45,12 +45,12 @@ The following XML example shows to connect to an ActiveMQ server on `localhost`,
 For receiving documents, a document receiver (JMS listener) must be started at each consumer instance. This can be done via two routes: 
 
 1. Call an XQuery function (preferred)
-2. Define a `StartupTrigger` in`conf.xml'
+2. Define a `StartupTrigger` in `conf.xml'
 
 Both are described in the following paragraphs.
 
 
-## Xquery function
+## XQuery function
 
 Starting the replication listener can be as easy as calling the `replication:register($jmsConfiguration)` function, with the same parameter set as used in the `conf.xml` option:
 
